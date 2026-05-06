@@ -1,6 +1,0 @@
-[2026-04-23 16:00:23][notice]Start backing up.
-[2026-04-23 16:00:23][notice]server info fcgi:On max execution time: 180 wp version:6.9.4 php version:8.2.29 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:110,97 MB memory_get_peak_usage:112,35 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
-[2026-04-23 16:00:23][notice]files: []
-[2026-04-28 21:49:16][notice]Start backing up.
-[2026-04-28 21:49:16][notice]server info fcgi:On max execution time: 180 wp version:6.9.4 php version:8.2.29 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:105,67 MB memory_get_peak_usage:107,10 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
-[2026-04-28 21:49:16][notice]files: []
