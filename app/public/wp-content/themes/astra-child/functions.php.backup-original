@@ -1,0 +1,150 @@
+<?php
+// Exit if accessed directly
+if ( !defined( 'ABSPATH' ) ) exit;
+
+// Desactivar modo Coming Soon de WooCommerce para que funcionen las páginas de productos
+// Estas líneas sobreescriben las opciones de la base de datos directamente
+add_filter( 'pre_option_woocommerce_coming_soon', '__return_false' );
+add_filter( 'pre_option_woocommerce_store_pages_only', '__return_false' );
+
+// También forzar la actualización de las opciones al cargar el sitio
+add_action( 'init', function() {
+    if ( get_option( 'woocommerce_coming_soon' ) === 'yes' ) {
+        update_option( 'woocommerce_coming_soon', 'no' );
+    }
+    if ( get_option( 'woocommerce_store_pages_only' ) === 'yes' ) {
+        update_option( 'woocommerce_store_pages_only', 'no' );
+    }
+}, 1 );
+
+// BEGIN ENQUEUE PARENT ACTION
+// AUTO GENERATED - Do not modify or remove comment markers above or below:
+
+if ( !function_exists( 'chld_thm_cfg_locale_css' ) ):
+    function chld_thm_cfg_locale_css( $uri ){
+        if ( empty( $uri ) && is_rtl() && file_exists( get_template_directory() . '/rtl.css' ) )
+            $uri = get_template_directory_uri() . '/rtl.css';
+        return $uri;
+    }
+endif;
+add_filter( 'locale_stylesheet_uri', 'chld_thm_cfg_locale_css' );
+         
+if ( !function_exists( 'child_theme_configurator_css' ) ):
+    function child_theme_configurator_css() {
+        wp_enqueue_style( 'chld_thm_cfg_child', trailingslashit( get_stylesheet_directory_uri() ) . 'style.css', array( 'astra-theme-css','woocommerce-layout','woocommerce-smallscreen','woocommerce-general' ) );
+    }
+endif;
+add_action( 'wp_enqueue_scripts', 'child_theme_configurator_css', 10 );
+
+// END ENQUEUE PARENT ACTION
+// Cambiar el texto de "Leer más" en los extractos
+add_filter( 'excerpt_more', function() {
+    return '... <a class="read-more-link" href="' . get_permalink() . '"> Descubre más sobre Artyom</a>';
+}, 21 );
+
+// Crear shortcode para el año actual
+add_shortcode( 'anio_actual', function() {
+    return date( 'Y' );
+});
+
+/**
+ * Shortcode Artyom - Grid + Carrusel de productos
+ */
+add_shortcode('artyom_home', function($atts) {
+    $atts = shortcode_atts([
+        'limit' => 8,
+        'columns' => 4
+    ], $atts, 'artyom_home');
+
+    // Obtener productos
+    $products = wc_get_products([
+        'limit' => intval($atts['limit']),
+        'orderby' => 'id',
+        'order' => 'DESC',
+        'visibility' => 'visible'
+    ]);
+
+    // Grid de productos WooCommerce
+    $grid = do_shortcode('[products limit="' . intval($atts['limit']) . '" columns="4" orderby="id" order="DESC" visibility="visible"]');
+
+    // Carrusel dinámico
+    $carousel = '';
+    if (!empty($products)) {
+        $carousel .= '<div class="artyom-carousel-section">';
+        $carousel .= '<h2>⭐ Productos Destacados</h2>';
+        $carousel .= '<div class="artyom-carousel-container">';
+        $carousel .= '<div class="artyom-carousel-track">';
+
+        foreach ($products as $product) {
+            $img = wp_get_attachment_image_url($product->get_image_id(), 'medium') ?: wc_placeholder_img_src();
+            $carousel .= '<div class="artyom-carousel-slide">';
+            $carousel .= '<a href="' . get_permalink($product->get_id()) . '">';
+            $carousel .= '<img src="' . esc_url($img) . '" alt="' . esc_attr($product->get_name()) . '">';
+            $carousel .= '<div class="slide-overlay">';
+            $carousel .= '<span class="slide-title">' . esc_html($product->get_name()) . '</span>';
+            $carousel .= '<span class="slide-price">' . $product->get_price_html() . '</span>';
+            $carousel .= '</div></a></div>';
+        }
+
+        $carousel .= '</div>';
+        $carousel .= '<button class="artyom-carousel-btn prev" onclick="moveArtyomCarousel(-1)">❮</button>';
+        $carousel .= '<button class="artyom-carousel-btn next" onclick="moveArtyomCarousel(1)">❯</button>';
+        $carousel .= '</div></div>';
+    }
+
+    // HTML completo
+    $output = '<div class="artyom-homepage">';
+    $output .= '<div class="artyom-header-section">';
+    $output .= '<h1>🛍️ Bienvenido a Artyom</h1>';
+    $output .= '<p>Descubre nuestros productos exclusivos</p>';
+    $output .= '</div>';
+    $output .= '<div class="artyom-products-section"><h2>Nuestros Productos</h2>' . $grid . '</div>';
+    $output .= $carousel;
+    $output .= '</div>';
+
+    // CSS y JS (solo una vez)
+    static $added = false;
+    if (!$added) {
+        $output .= '<style>
+.artyom-homepage { max-width:1400px; margin:0 auto; padding:20px; font-family:Segoe UI,sans-serif; }
+.artyom-header-section { text-align:center; padding:60px 20px; background:linear-gradient(135deg,#667eea 0%,#764ba2 100%); color:white; border-radius:20px; margin-bottom:50px; }
+.artyom-header-section h1 { font-size:3em; margin-bottom:15px; text-shadow:2px 2px 4px rgba(0,0,0,0.2); }
+.artyom-header-section p { font-size:1.3em; opacity:0.9; }
+.artyom-products-section h2, .artyom-carousel-section h2 { text-align:center; font-size:2.2em; color:#333; margin-bottom:40px; }
+.artyom-products-section h2::after, .artyom-carousel-section h2::after { content:""; display:block; width:80px; height:4px; background:linear-gradient(135deg,#667eea,#764ba2); margin:15px auto 0; border-radius:2px; }
+.artyom-carousel-section { margin-bottom:60px; }
+.artyom-carousel-container { position:relative; width:100%; overflow:hidden; border-radius:15px; box-shadow:0 10px 40px rgba(0,0,0,0.1); background:#fff; }
+.artyom-carousel-track { display:flex; gap:20px; transition:transform 0.5s ease-in-out; padding:20px; }
+.artyom-carousel-slide { min-width:calc(25% - 20px); position:relative; border-radius:12px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:transform 0.3s ease; }
+.artyom-carousel-slide:hover { transform:translateY(-10px); box-shadow:0 15px 30px rgba(0,0,0,0.2); }
+.artyom-carousel-slide img { width:100%; height:250px; object-fit:cover; display:block; }
+.artyom-carousel-slide a { text-decoration:none; color:inherit; display:block; }
+.slide-overlay { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(to top,rgba(0,0,0,0.85),transparent); color:white; padding:20px 15px; display:flex; flex-direction:column; gap:5px; }
+.slide-title { font-size:1em; font-weight:600; }
+.slide-price { font-size:0.9em; color:#a8e6cf; }
+.artyom-carousel-btn { position:absolute; top:50%; transform:translateY(-50%); background:rgba(102,126,234,0.9); color:white; border:none; width:50px; height:50px; border-radius:50%; cursor:pointer; font-size:20px; z-index:10; transition:all 0.3s ease; display:flex; align-items:center; justify-content:center; }
+.artyom-carousel-btn:hover { background:rgba(118,75,162,1); transform:translateY(-50%) scale(1.1); }
+.artyom-carousel-btn.prev { left:15px; }
+.artyom-carousel-btn.next { right:15px; }
+@media(max-width:768px) { .artyom-header-section h1{font-size:2em} .artyom-header-section{padding:40px 15px} .artyom-carousel-slide{min-width:calc(50% - 10px)} .artyom-carousel-slide img{height:180px} }
+@media(max-width:480px) { .artyom-carousel-slide{min-width:calc(100% - 20px)} }
+</style>';
+        $output .= '<script>
+let ap=0;
+function moveArtyomCarousel(d){
+    const t=document.querySelector(".artyom-carousel-track");
+    const s=document.querySelectorAll(".artyom-carousel-slide");
+    if(!t||!s.length)return;
+    const spv=window.innerWidth<480?1:window.innerWidth<768?2:4;
+    const mx=s.length-spv;
+    ap+=d;
+    if(ap<0)ap=0;
+    if(ap>mx)ap=mx;
+    t.style.transform="translateX(-"+(ap*(100/spv))+"%)";
+}
+document.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")moveArtyomCarousel(-1);if(e.key==="ArrowRight")moveArtyomCarousel(1);});
+</script>';
+        $added=true;
+    }
+    return $output;
+});

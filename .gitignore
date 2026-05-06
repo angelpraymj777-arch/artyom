@@ -1,0 +1,20 @@
+# Excluir archivos de WordPress y plugins
+app/public/wp-content/plugins/
+app/public/wp-content/uploads/
+app/public/wp-content/cache/
+app/public/wp-includes/
+
+# Archivos de configuración local
+app/sql/local.sql
+conf/
+
+# Logs
+logs/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos grandes
+*.log
+*.tmp

@@ -1,0 +1,5 @@
+Log created: 2026-04-22 21:57:40
+Type: backup
+[2026-04-22 21:58:16][notice]Start backing up.
+[2026-04-22 21:58:16][notice]server info fcgi:On max execution time: 180 wp version:6.9.4 php version:8.2.29 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:134,07 MB memory_get_peak_usage:137,77 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2026-04-22 21:58:16][notice]Backup cancelled.

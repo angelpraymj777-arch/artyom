@@ -1,0 +1,209 @@
+Log created: 2026-05-06 14:47:51
+Type: backup
+[2026-05-06 14:47:54][notice]Start backing up.
+[2026-05-06 14:47:54][notice]server info fcgi:On max execution time: 180 wp version:6.9.4 php version:8.2.29 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:127,33 MB memory_get_peak_usage:131,01 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2026-05-06 14:47:54][notice]Prepare to backup backup_db files.
+[2026-05-06 14:47:54][notice]Start exporting database.
+[2026-05-06 14:47:54][notice]Preparing to dump table wp_wfls_role_counts
+[2026-05-06 14:47:54][notice]Preparing to dump table wp_cartflows_ca_email_templates
+[2026-05-06 14:47:54][notice]Preparing to dump table wp_fbv_attachment_folder
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_gla_attribute_mapping_rules
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_gla_merchant_issues
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_automation_triggers
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_automations
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_forms
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_statistics_bounces
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_rank_math_internal_meta
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_srfm_payments
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wc_category_lookup
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wc_reserved_stock
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfauditevents
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfblockediplog
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfcrawlers
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wffilechanges
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wflocs
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfls_settings
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfnotifications
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfreversecache
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfsecurityevents
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wftrafficrates
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wfwaffailures
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wpforms_logs
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_wpforms_tasks_meta
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_actionscheduler_claims
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_actionscheduler_groups
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_cartflows_ca_cart_abandonment
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_cartflows_ca_email_templates_meta
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_e_events
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_fbv
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_gla_shipping_times
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_links
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_automation_versions
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_custom_fields
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_dynamic_segment_filters
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_feature_flags
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_log
+[2026-05-06 14:47:55][notice]Preparing to dump table wp_mailpoet_migrations
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_newsletter_option
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_newsletter_option_fields
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_newsletter_posts
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_newsletter_segment
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_scheduled_task_subscribers
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_settings
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_statistics_forms
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_subscriber_custom_field
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_subscriber_ips
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_tags
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_user_agents
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_user_flags
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_term_relationships
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wc_product_download_directories
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wc_rate_limits
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wc_tax_rate_classes
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wc_webhooks
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wfhoover
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wflivetraffichuman
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_wfls_2fa_secrets
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_woocommerce_attribute_taxonomies
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_woocommerce_log
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_woocommerce_order_items
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_woocommerce_payment_tokens
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_woocommerce_shipping_zones
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_cartflows_ca_email_history
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_commentmeta
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_gla_shipping_rates
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_litespeed_avatar
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_litespeed_url
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_automation_run_subjects
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_segments
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_sending_queues
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_statistics_newsletters
+[2026-05-06 14:47:56][notice]Preparing to dump table wp_mailpoet_stats_notifications
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_mailpoet_subscriber_segment
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_mailpoet_subscriber_tag
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_rank_math_internal_links
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_term_taxonomy
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_terms
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_usermeta
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_customer_lookup
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_download_log
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_order_coupon_lookup
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_order_operational_data
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_order_tax_lookup
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_orders_meta
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wc_product_attributes_lookup
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_wflogins
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_api_keys
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_order_itemmeta
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_payment_tokenmeta
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_sessions
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_shipping_zone_locations
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_shipping_zone_methods
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_woocommerce_tax_rate_locations
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_gla_merchant_price_benchmarks
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_litespeed_img_optming
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_mailpoet_automation_run_logs
+[2026-05-06 14:47:57][notice]Preparing to dump table wp_mailpoet_newsletter_links
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_newsletters
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_statistics_clicks
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_statistics_unsubscribes
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_srfm_entries
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_users
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_admin_note_actions
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_admin_notes
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wfblocks7
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wfhits
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wfsnipcache
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wpforms_payment_meta
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_termmeta
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_order_addresses
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_order_stats
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wfissues
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wfpendingissues
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_woocommerce_tax_rates
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_litespeed_url_file
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_automation_runs
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_scheduled_tasks
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_statistics_opens
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_mailpoet_statistics_woocommerce_purchases
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_order_product_lookup
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_woocommerce_downloadable_product_permissions
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_product_meta_lookup
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_comments
+[2026-05-06 14:47:58][notice]Preparing to dump table wp_wc_orders
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_wpforms_payments
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_mailpoet_subscribers
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_wfstatus
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_gla_budget_recommendations
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_actionscheduler_logs
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_mailpoet_newsletter_templates
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_postmeta
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_actionscheduler_actions
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_wfconfig
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_posts
+[2026-05-06 14:47:59][notice]Preparing to dump table wp_options
+[2026-05-06 14:48:00][notice]Preparing to dump table wp_simply_static_pages
+[2026-05-06 14:48:00][notice]Preparing to dump table wp_wfknownfilelist
+[2026-05-06 14:48:01][notice]Preparing to dump table wp_wffilemods
+[2026-05-06 14:48:02][notice]Exporting database finished.
+[2026-05-06 14:48:02][notice]Start compressing database
+[2026-05-06 14:48:02][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_db.sql
+[2026-05-06 14:48:04][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_db.part001.zip, filesize: 7,17 MB
+[2026-05-06 14:48:04][notice]Compressing database completed
+[2026-05-06 14:48:04][notice]Backing up backup_db completed.
+[2026-05-06 14:48:04][notice]Prepare to backup backup_themes files.
+[2026-05-06 14:48:05][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_themes.part001.zip index:1279
+[2026-05-06 14:48:20][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_themes.part001.zip success. index:1279 file size:24,93 MB
+[2026-05-06 14:48:21][notice]Backing up backup_themes completed.
+[2026-05-06 14:48:22][notice]Prepare to backup backup_plugin files.
+[2026-05-06 14:48:37][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part001.zip index:10940
+[2026-05-06 14:51:51][error]Task timed out.
+[2026-05-06 14:52:18][notice]Start backing up.
+[2026-05-06 14:52:18][notice]server info fcgi:On max execution time: 180 wp version:6.9.4 php version:8.2.29 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:105,01 MB memory_get_peak_usage:106,61 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2026-05-06 14:52:18][notice]Prepare to backup backup_plugin files.
+[2026-05-06 14:52:32][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part001.zip index:10940
+[2026-05-06 14:52:42][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part001.zip success. index:10940 file size:57,39 MB
+[2026-05-06 14:52:43][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part002.zip index:31060
+[2026-05-06 14:57:21][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part002.zip success. index:31060 file size:62,45 MB
+[2026-05-06 14:57:23][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part003.zip index:37854
+[2026-05-06 14:59:12][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part003.zip success. index:37854 file size:26,26 MB
+[2026-05-06 14:59:13][notice]Backing up backup_plugin completed.
+[2026-05-06 14:59:13][notice]Prepare to backup backup_uploads files.
+[2026-05-06 14:59:18][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part001.zip index:2746
+[2026-05-06 15:00:14][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part001.zip success. index:2746 file size:60,72 MB
+[2026-05-06 15:00:14][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part002.zip index:10371
+[2026-05-06 15:02:03][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part002.zip success. index:10371 file size:75,94 MB
+[2026-05-06 15:02:04][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part003.zip index:12820
+[2026-05-06 15:02:31][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part003.zip success. index:12820 file size:41,31 MB
+[2026-05-06 15:02:31][notice]Backing up backup_uploads completed.
+[2026-05-06 15:02:31][notice]Prepare to backup backup_content files.
+[2026-05-06 15:02:32][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_content.part001.zip index:1320
+[2026-05-06 15:03:07][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_content.part001.zip success. index:1320 file size:16,98 MB
+[2026-05-06 15:03:11][notice]Backing up backup_content completed.
+[2026-05-06 15:03:11][notice]Prepare to backup backup_core files.
+[2026-05-06 15:03:13][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_core.part001.zip index:2921
+[2026-05-06 15:03:47][notice]Compressing zip file:artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_core.part001.zip success. index:2921 file size:14,59 MB
+[2026-05-06 15:03:48][notice]Backing up backup_core completed.
+[2026-05-06 15:03:48][notice]Prepare to backup backup_merge files.
+[2026-05-06 15:03:48][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_db.zip
+[2026-05-06 15:03:48][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part001.zip, filesize: 7,11 MB
+[2026-05-06 15:03:48][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_themes.zip
+[2026-05-06 15:03:49][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part001.zip, filesize: 31,79 MB
+[2026-05-06 15:03:49][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part001.zip
+[2026-05-06 15:03:50][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part001.zip, filesize: 85,79 MB
+[2026-05-06 15:03:50][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part002.zip
+[2026-05-06 15:03:52][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part001.zip, filesize: 144,18 MB
+[2026-05-06 15:03:53][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_plugin.part003.zip
+[2026-05-06 15:03:54][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part001.zip, filesize: 168,58 MB
+[2026-05-06 15:03:54][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part001.zip
+[2026-05-06 15:03:56][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part002.zip, filesize: 58,74 MB
+[2026-05-06 15:03:56][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part002.zip
+[2026-05-06 15:03:58][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part002.zip, filesize: 132,12 MB
+[2026-05-06 15:03:58][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_uploads.part003.zip
+[2026-05-06 15:03:59][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part002.zip, filesize: 172,42 MB
+[2026-05-06 15:04:00][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_content.zip
+[2026-05-06 15:04:01][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part002.zip, filesize: 188,81 MB
+[2026-05-06 15:04:04][notice]Prepare to zip file. file: artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_core.zip
+[2026-05-06 15:04:04][notice]Adding zip files completed.artyom.local_wpvivid-6a5c11aa55235_2026-05-06-14-47_backup_all.part003.zip, filesize: 14,15 MB
+[2026-05-06 15:04:04][notice]Backing up backup_merge completed.
+[2026-05-06 15:04:04][notice]Backup completed.

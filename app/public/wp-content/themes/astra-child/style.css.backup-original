@@ -1,0 +1,25 @@
+/*
+Theme Name: Astra Child
+Theme URI: https://wpastra.com/
+Template: astra
+Author: Brainstorm Force
+Author URI: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+Description: The Astra WordPress theme is lightning-fast and highly customizable. It has over 1 million downloads and the only theme in the world with 6,000+ five-star reviews! It's ideal for professional web designers, solopreneurs, small businesses, eCommerce, membership sites and any type of website. It offers special features and templates so it works perfectly with all page builders like Spectra, Elementor, Beaver Builder, etc. Fast performance, clean code, mobile-first design and schema markup are all built-in, making the theme exceptionally SEO-friendly. It's fully compatible with WooCommerce, SureCart and other eCommerce plugins and comes with lots of store-friendly features and templates. Astra also provides expert support for free users. A dedicated team of fully trained WordPress experts are on hand to help with every aspect of the theme. Try the live demo of Astra: https://zipwp.org/themes/astra/
+Tags: custom-menu,custom-logo,entertainment,one-column,two-columns,left-sidebar,e-commerce,right-sidebar,custom-colors,editor-style,featured-images,full-width-template,microformats,post-formats,rtl-language-support,theme-options,threaded-comments,translation-ready,blog
+Version: 4.12.7.1776294875
+Updated: 2026-04-16 02:14:35
+
+*/
+
+/* Fondo gris */
+body, .site, .site-content { background-color: #f0f0f0 !important; }
+
+/* Lila a rojo suave */
+a:hover, .artyom-header-section { color: #c0392b; }
+.artyom-header-section, .artyom-header-section h1 { background: linear-gradient(135deg, #c0392b, #a93226) !important; }
+.artyom-products-section h2::after, .artyom-carousel-section h2::after { background: linear-gradient(135deg, #c0392b, #a93226) !important; }
+.artyom-carousel-btn, button, .woocommerce a.button { background: #c0392b !important; }
+.artyom-carousel-btn:hover, button:hover { background: #a93226 !important; }
+.slide-overlay { background: linear-gradient(to top, rgba(192, 57, 43, 0.85), transparent) !important; }
+.slide-price, .woocommerce-Price-amount { color: #c0392b !important; }
+.woocommerce ul.products li.product:hover { box-shadow: 0 8px 25px rgba(192, 57, 43, 0.12) !important; }
