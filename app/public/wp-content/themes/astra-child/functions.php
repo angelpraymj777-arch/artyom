@@ -733,9 +733,111 @@ add_action('wp_ajax_artyom_enviar_contacto', 'artyom_ajax_enviar_contacto');
  * Enqueue scripts y localize para AJAX
  */
 function artyom_enqueue_ajax_scripts() {
-    wp_localize_script('jquery', 'artyom_ajax', [
+    // Script principal para AJAX
+    wp_enqueue_script('artyom-ajax', get_stylesheet_directory_uri() . '/js/artyom-ajax.js', ['jquery'], '1.0.0', true);
+    
+    wp_localize_script('artyom-ajax', 'artyom_ajax', [
         'ajaxurl' => admin_url('admin-ajax.php'),
         'nonce' => wp_create_nonce('artyom_ajax_nonce')
     ]);
+    
+    // Script para formulario de leads
+    wp_enqueue_script('artyom-leads', get_stylesheet_directory_uri() . '/js/artyom-leads.js', ['jquery'], '1.0.0', true);
+    
+    wp_localize_script('artyom-leads', 'leadData', [
+        'ajaxurl' => admin_url('admin-ajax.php'),
+        'nonce' => wp_create_nonce('artyom_lead_nonce')
+    ]);
 }
 add_action('wp_enqueue_scripts', 'artyom_enqueue_ajax_scripts');
+
+// ============================================
+// DÍA 12 - BLOQUE 4: Handlers de Leads
+// ============================================
+
+/**
+ * AJAX: Guardar lead (Custom Post Type)
+ */
+function artyom_guardar_lead_ajax() {
+    // Verificar nonce usando check_ajax_referer
+    check_ajax_referer('artyom_lead_nonce', 'seguridad');
+    
+    // Sanitizar datos
+    $nombre = sanitize_text_field($_POST['nombre'] ?? '');
+    $email = sanitize_email($_POST['email'] ?? '');
+    $telefono = sanitize_text_field($_POST['telefono'] ?? '');
+    
+    // Validar datos
+    if (empty($nombre)) {
+        wp_send_json_error('El nombre es requerido');
+        return;
+    }
+    
+    if (empty($email) || !is_email($email)) {
+        wp_send_json_error('El email no es válido');
+        return;
+    }
+    
+    // Verificar si ya existe un lead con este email
+    $lead_existente = get_posts([
+        'post_type' => 'lead',
+        'meta_query' => [
+            ['key' => '_lead_email', 'value' => $email]
+        ]
+    ]);
+    
+    if (!empty($lead_existente)) {
+        wp_send_json_error('Ya existe un lead registrado con este email');
+        return;
+    }
+    
+    // Crear el lead como Custom Post Type
+    $lead_id = wp_insert_post([
+        'post_title' => 'Lead: ' . $nombre . ' - ' . current_time('d/m/Y H:i'),
+        'post_name' => 'lead-' . sanitize_title($nombre) . '-' . time(),
+        'post_type' => 'lead',
+        'post_status' => 'publish',
+        'post_author' => 1,
+        'meta_input' => [
+            '_lead_nombre' => $nombre,
+            '_lead_email' => $email,
+            '_lead_telefono' => $telefono,
+            '_lead_fecha' => current_time('d/m/Y H:i'),
+            '_lead_origen' => 'formulario-web'
+        ]
+    ]);
+    
+    if (is_wp_error($lead_id)) {
+        wp_send_json_error('Error al guardar el lead');
+        return;
+    }
+    
+    wp_send_json_success([
+        'mensaje' => '¡Gracias ' . $nombre . '! Te contactaremos pronto.',
+        'lead_id' => $lead_id
+    ]);
+}
+add_action('wp_ajax_nopriv_artyom_guardar_lead', 'artyom_guardar_lead_ajax');
+add_action('wp_ajax_artyom_guardar_lead', 'artyom_guardar_lead_ajax');
+
+/**
+ * Registrar Custom Post Type 'lead'
+ */
+function artyom_register_lead_cpt() {
+    register_post_type('lead', [
+        'label' => 'Leads',
+        'description' => 'Leads captados del formulario web',
+        'labels' => [
+            'name' => 'Leads',
+            'singular_name' => 'Lead',
+            'add_new_item' => 'Agregar Lead',
+            'edit_item' => 'Editar Lead',
+            'view_item' => 'Ver Lead'
+        ],
+        'public' => false,
+        'show_ui' => true,
+        'capability_type' => 'post',
+        'supports' => ['title', 'custom-fields']
+    ]);
+}
+add_action('init', 'artyom_register_lead_cpt');
