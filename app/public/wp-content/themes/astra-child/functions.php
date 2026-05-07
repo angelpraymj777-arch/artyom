@@ -489,36 +489,49 @@ add_action('init', function() {
     ]);
 });
 
-// ============================================
-// DÍA 11 - Clase Producto (OOP básico)
-// ============================================
-class Producto {
-    public string $nombre;
-    public float $precio;
-    public string $descripcion = '';
-    public bool $disponible = true;
-
-    public function __construct(string $nombre, float $precio) {
-        $this->nombre = $nombre;
-        $this->precio = $precio;
+// Estilos de la página Servicios
+add_action('wp_head', function() {
+    if (is_page('servicios')) {
+        echo '<style>
+.artyom-servicios-page { max-width:1200px; margin:0 auto; padding:0 20px 60px; font-family:"Segoe UI",system-ui,sans-serif; color:#333; background:#fff; }
+.servicios-hero { position:relative; height:450px; overflow:hidden; margin:0 0 60px; border-radius:0 0 20px 20px; }
+.servicios-hero img { width:100%; height:100%; object-fit:cover; display:block; }
+.hero-overlay { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(to top,rgba(0,0,0,0.8),transparent); padding:40px; text-align:center; color:#fff; }
+.hero-overlay h1 { font-size:2.8em; margin:0 0 10px; font-weight:300; letter-spacing:3px; }
+.hero-overlay p { font-size:1.2em; opacity:0.9; margin:0; }
+.servicios-content { max-width:1100px; margin:0 auto; padding:0 40px; }
+.servicios-intro { text-align:center; background:#f8f9fa; padding:50px 40px; border-radius:16px; margin-bottom:60px; }
+.servicios-intro h2 { font-size:2em; color:#1a1a2e; margin:0 0 20px; font-weight:400; }
+.servicios-intro p { font-size:1.1em; line-height:1.9; color:#555; max-width:700px; margin:0 auto; }
+.servicios-section { margin-bottom:60px; text-align:center; }
+.section-title { font-size:2em; color:#1a1a2e; margin:0 0 40px; font-weight:400; position:relative; }
+.section-title::after { content:""; display:block; width:60px; height:4px; background:#c0392b; margin:15px auto 0; border-radius:2px; }
+.servicios-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; max-width:1000px; margin:0 auto; }
+.servicio-card { background:#fff; border-radius:16px; padding:40px 30px; box-shadow:0 5px 20px rgba(0,0,0,0.08); transition:transform 0.3s ease; text-align:center; }
+.servicio-card:hover { transform:translateY(-5px); box-shadow:0 15px 35px rgba(0,0,0,0.15); }
+.servicio-icon { font-size:2.5em; display:block; margin-bottom:15px; }
+.servicio-card h3 { font-size:1.2em; color:#1a1a2e; margin:0 0 12px; text-align:center; }
+.servicio-card p { font-size:0.95em; color:#666; line-height:1.6; margin:0; text-align:center; }
+.bg-alt { background:#f8f9fa; padding:50px 40px; border-radius:16px; margin:0 -40px 60px -40px; overflow:hidden; }
+.pagos-container { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; max-width:900px; margin:0 auto; }
+.pago-item { background:#fff; padding:35px 25px; border-radius:16px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.05); }
+.pago-icon { font-size:2.2em; display:block; margin-bottom:12px; }
+.pago-item h4 { font-size:1.1em; color:#1a1a2e; margin:0 0 10px; text-align:center; }
+.pago-item p { font-size:0.9em; color:#666; line-height:1.5; margin:0; text-align:center; }
+.servicios-cta { background:#1a1a2e; padding:50px 40px; border-radius:16px; text-align:center; color:#fff; overflow:hidden; margin-bottom:60px; }
+.servicios-cta h3 { font-size:1.6em; margin:0 0 15px; }
+.servicios-cta p { font-size:1.05em; opacity:0.9; margin:0 0 25px; max-width:500px; margin-left:auto; margin-right:auto; }
+.cta-button { display:inline-block; padding:14px 35px; background:#c0392b; color:#fff; text-decoration:none; border-radius:30px; font-weight:600; transition:all 0.3s ease; }
+.cta-button:hover { background:#fff; color:#c0392b; transform:translateY(-3px); }
+.site-footer, .ast-footer-copyright, footer { background:#f0f0f0 !important; }
+body { overflow-x:hidden; }
+.artyom-servicios-page { overflow:hidden; }
+#page { overflow:visible; }
+@media(max-width:900px) { .servicios-grid { grid-template-columns:repeat(2,1fr); } .pagos-container { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:600px) { .servicios-hero { height:300px; } .hero-overlay h1 { font-size:2em; } .servicios-grid { grid-template-columns:1fr; } .pagos-container { grid-template-columns:1fr; } .servicios-intro { padding:40px 25px; } }
+</style>';
     }
-
-    public function mostrar(): string {
-        $estado = $this->disponible ? 'Disponible' : 'No disponible';
-        return "{$this->nombre} - \${$this->precio} ({$estado})";
-    }
-
-    public function aplicar_descuento(float $porcentaje): float {
-        return $this->precio * (1 - $porcentaje / 100);
-    }
-}
-
-// Instanciar ejemplo (para prueba)
-// $p = new Producto('Camisa Azul', 25000);
-// echo $p->mostrar();
-
-// Fin Día 11 - OOP
-// ============================================
+});
 
 // ============================================
 // DÍA 11 - Shortcode [ultimos_posts]
@@ -594,50 +607,3 @@ function mi_ultimos_posts_shortcode($atts) {
     return $html;
 }
 add_shortcode('ultimos_posts', 'mi_ultimos_posts_shortcode');
-
-// Fin Día 11
-// ============================================
-
-// Estilos de la página Servicios
-add_action('wp_head', function() {
-    if (is_page('servicios')) {
-        echo '<style>
-.artyom-servicios-page { max-width:1200px; margin:0 auto; padding:0 20px 60px; font-family:"Segoe UI",system-ui,sans-serif; color:#333; background:#fff; }
-.servicios-hero { position:relative; height:450px; overflow:hidden; margin:0 0 60px; border-radius:0 0 20px 20px; }
-.servicios-hero img { width:100%; height:100%; object-fit:cover; display:block; }
-.hero-overlay { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(to top,rgba(0,0,0,0.8),transparent); padding:40px; text-align:center; color:#fff; }
-.hero-overlay h1 { font-size:2.8em; margin:0 0 10px; font-weight:300; letter-spacing:3px; }
-.hero-overlay p { font-size:1.2em; opacity:0.9; margin:0; }
-.servicios-content { max-width:1100px; margin:0 auto; padding:0 40px; }
-.servicios-intro { text-align:center; background:#f8f9fa; padding:50px 40px; border-radius:16px; margin-bottom:60px; }
-.servicios-intro h2 { font-size:2em; color:#1a1a2e; margin:0 0 20px; font-weight:400; }
-.servicios-intro p { font-size:1.1em; line-height:1.9; color:#555; max-width:700px; margin:0 auto; }
-.servicios-section { margin-bottom:60px; text-align:center; }
-.section-title { font-size:2em; color:#1a1a2e; margin:0 0 40px; font-weight:400; position:relative; }
-.section-title::after { content:""; display:block; width:60px; height:4px; background:#c0392b; margin:15px auto 0; border-radius:2px; }
-.servicios-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; max-width:1000px; margin:0 auto; }
-.servicio-card { background:#fff; border-radius:16px; padding:40px 30px; box-shadow:0 5px 20px rgba(0,0,0,0.08); transition:transform 0.3s ease; text-align:center; }
-.servicio-card:hover { transform:translateY(-5px); box-shadow:0 15px 35px rgba(0,0,0,0.15); }
-.servicio-icon { font-size:2.5em; display:block; margin-bottom:15px; }
-.servicio-card h3 { font-size:1.2em; color:#1a1a2e; margin:0 0 12px; text-align:center; }
-.servicio-card p { font-size:0.95em; color:#666; line-height:1.6; margin:0; text-align:center; }
-.bg-alt { background:#f8f9fa; padding:50px 40px; border-radius:16px; margin:0 -40px 60px -40px; overflow:hidden; }
-.pagos-container { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; max-width:900px; margin:0 auto; }
-.pago-item { background:#fff; padding:35px 25px; border-radius:16px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.05); }
-.pago-icon { font-size:2.2em; display:block; margin-bottom:12px; }
-.pago-item h4 { font-size:1.1em; color:#1a1a2e; margin:0 0 10px; text-align:center; }
-.pago-item p { font-size:0.9em; color:#666; line-height:1.5; margin:0; text-align:center; }
-.servicios-cta { background:#1a1a2e; padding:50px 40px; border-radius:16px; text-align:center; color:#fff; overflow:hidden; margin-bottom:60px; }
-.servicios-cta h3 { font-size:1.6em; margin:0 0 15px; }
-.servicios-cta p { font-size:1.05em; opacity:0.9; margin:0 0 25px; max-width:500px; margin-left:auto; margin-right:auto; }
-.cta-button { display:inline-block; padding:14px 35px; background:#c0392b; color:#fff; text-decoration:none; border-radius:30px; font-weight:600; transition:all 0.3s ease; }
-.cta-button:hover { background:#fff; color:#c0392b; transform:translateY(-3px); }
-.site-footer, .ast-footer-copyright, footer { background:#f0f0f0 !important; }
-body { overflow-x:hidden; }
-.artyom-servicios-page { overflow:hidden; }
-#page { overflow:visible; }
-@media(max-width:900px) { .servicios-grid { grid-template-columns:repeat(2,1fr); } .pagos-container { grid-template-columns:repeat(2,1fr); } }
-@media(max-width:600px) { .servicios-hero { height:300px; } .hero-overlay h1 { font-size:2em; } .servicios-grid { grid-template-columns:1fr; } .pagos-container { grid-template-columns:1fr; } .servicios-intro { padding:40px 25px; } }
-</style>';
-    }
-});
