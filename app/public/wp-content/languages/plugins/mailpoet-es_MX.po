@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-04-27 20:59:08+0000\n"
+"PO-Revision-Date: 2026-05-04 12:37:53+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -9,96 +9,433 @@ msgstr ""
 "Language: es_MX\n"
 "Project-Id-Version: MailPoet - MailPoet\n"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:776
-msgid "Encourage customers to rebook after their booking is completed."
+#: lib/Util/Notices/SendingQueueBodyCleanupNotice.php:44
+msgid "MailPoet now includes a setting to automatically purge rendered email bodies from completed sends to reduce database size. By default, sends older than 30 days are purged. The \"View in browser\" link for purged emails will re-render from the original template. You can change this in [link]Settings → Advanced[/link]."
 msgstr ""
+
+#: lib/Tags/RestApi/Endpoints/TagsBulkDeleteEndpoint.php:25
+#: lib/Tags/RestApi/Endpoints/TagsBulkDeleteEndpoint.php:39
+msgid "At least one tag id is required."
+msgstr ""
+
+#: lib/Tags/RestApi/Endpoints/TagPutEndpoint.php:51
+#: lib/Tags/RestApi/Endpoints/TagsPostEndpoint.php:41
+msgid "A tag with this name already exists."
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:156
+msgid "Currency"
+msgstr "Moneda"
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:154
+msgid "Unsubscribes"
+msgstr "Cancelaciones de suscripción"
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:153
+msgid "Bounces"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:152
+msgid "Unique clicks"
+msgstr "Clics únicos"
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:151
+msgid "Machine opens"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:150
+msgid "Unique opens"
+msgstr "Aperturas individuales"
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:149
+msgid "Total sent"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:145
+msgid "Newsletter ID"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:134
+msgid "Click count"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:132
+msgid "Machine opened"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:131
+msgid "Open count"
+msgstr ""
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:130
+msgid "First open at"
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:216
+msgid "No eligible recipients found. All non-openers have since unsubscribed, bounced, or left the original segments."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:180
+msgid "All recipients have already opened this email."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:174
+msgid "The subject line must be different from the original email."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:168
+msgid "Subject line is required."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:146
+msgid "You can only resend this email within 3 days of sending it."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:142
+msgid "You can resend this email at least 1 day after it was sent."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:136
+msgid "This email has no sent date and cannot be resent."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:130
+msgid "This email has already been resent."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:125
+msgid "A resent email cannot be resent again."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:120
+msgid "This email is still being sent. Wait until sending is complete."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:114
+msgid "Only sent newsletters can be resent."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:109
+msgid "Only standard newsletters can be resent."
+msgstr ""
+
+#: lib/Newsletter/NewsletterResendController.php:104
+msgid "Resend to non-openers requires email tracking to be enabled."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:176
+msgid "AI did not return any valid suggestions. Please try again."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:139
+msgid "AI returned an unexpected response."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:124
+msgid "Failed to generate suggestions. Please check your AI provider configuration and try again."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:109
+msgid "AI text generation is not available. Please check your AI provider configuration."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:67
+msgid "Email body is empty. Add content before generating suggestions."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:55
+msgid "You are not allowed to generate suggestions for this email."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:47
+msgid "Email not found."
+msgstr ""
+
+#: lib/EmailEditor/Integrations/MailPoet/Endpoints/GenerateSubjectSuggestionsEndpoint.php:38
+msgid "AI text generation is not available."
+msgstr ""
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:186
+msgid "Shop Now"
+msgstr "Compra ahora"
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:173
+msgid "Use this code for 20% off your next order."
+msgstr ""
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:126
+msgid "To make your day even sweeter, here's a special treat just for you."
+msgstr ""
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:113
+msgid "It's your special day and we want to celebrate with you!"
+msgstr ""
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:109
+msgid "Happy Birthday, [subscriber:firstname | default:friend]!"
+msgstr ""
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:88
+msgid "Birthday celebration"
+msgstr ""
+
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:19
+msgid "Birthday Celebration"
+msgstr ""
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:92
+msgid "Send a birthday email to your subscribers on their special day."
+msgstr ""
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:91
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:95
+msgid "Birthday email"
+msgstr ""
+
+#: lib/Automation/Engine/Registry.php:69
+msgctxt "automation template category title"
+msgid "Celebrations"
+msgstr ""
+
+#: lib/API/MP/v1/Tags.php:154
+msgid "Tag id is required."
+msgstr ""
+
+#: lib/API/MP/v1/Tags.php:122
+msgid "The tag couldn’t be deleted from the database"
+msgstr ""
+
+#: lib/API/MP/v1/Tags.php:98
+msgid "The tag couldn’t be updated in the database"
+msgstr ""
+
+#: lib/API/MP/v1/Tags.php:82 lib/API/MP/v1/Tags.php:179
+msgid "This tag already exists."
+msgstr ""
+
+#: lib/API/MP/v1/Tags.php:48
+msgid "The tag couldn’t be created in the database"
+msgstr ""
+
+#: lib/API/MP/v1/Subscribers.php:639 lib/API/MP/v1/Subscribers.php:674
+#: lib/API/MP/v1/Subscribers.php:684 lib/API/MP/v1/Subscribers.php:692
+#: lib/API/MP/v1/Tags.php:75 lib/API/MP/v1/Tags.php:170
+#: lib/Tags/RestApi/Endpoints/TagPutEndpoint.php:43
+msgid "Tag name is required."
+msgstr ""
+
+#: lib/API/MP/v1/Subscribers.php:601 lib/API/MP/v1/Subscribers.php:620
+#: lib/API/MP/v1/Tags.php:62 lib/API/MP/v1/Tags.php:112
+#: lib/API/MP/v1/Tags.php:143 lib/API/MP/v1/Tags.php:161
+#: lib/Tags/RestApi/Endpoints/TagDeleteEndpoint.php:29
+#: lib/Tags/RestApi/Endpoints/TagPutEndpoint.php:29
+msgid "The tag does not exist."
+msgstr ""
+
+#. translators: %s is an error message
+#: lib/API/MP/v1/Subscribers.php:181 lib/API/MP/v1/Subscribers.php:251
+msgid "Failed to save subscriber tags: %s"
+msgstr ""
+
+#: lib/API/JSON/v1/SubscriberStats.php:174
+msgid "WooCommerce customer sync"
+msgstr ""
+
+#: lib/API/JSON/v1/SubscriberStats.php:172
+msgid "WordPress user sync"
+msgstr ""
+
+#: lib/API/JSON/v1/SubscriberStats.php:168
+msgid "admin"
+msgstr ""
+
+#: lib/API/JSON/v1/SubscriberStats.php:166
+msgid "import"
+msgstr "Importar"
+
+#: lib/API/JSON/v1/SubscriberStats.php:164
+msgid "MailPoet subscription form"
+msgstr ""
+
+#: lib/API/JSON/v1/StatisticsExport.php:154
+#: lib/API/JSON/v1/StatisticsExport.php:166
+#: lib/API/JSON/v1/StatisticsExport.php:173
+msgid "Export task not found."
+msgstr ""
+
+#: lib/API/JSON/v1/StatisticsExport.php:141
+msgid "Missing task id."
+msgstr ""
+
+#: lib/API/JSON/v1/StatisticsExport.php:111
+#: lib/API/JSON/v1/StatisticsExport.php:147
+msgid "Per-recipient export requires a MailPoet plan with detailed analytics."
+msgstr ""
+
+#: lib/API/JSON/v1/StatisticsExport.php:89
+msgid "Could not generate the export. Please try again."
+msgstr ""
+
+#: lib/API/JSON/v1/StatisticsExport.php:62
+#: lib/API/JSON/v1/StatisticsExport.php:100
+msgid "Missing newsletter id."
+msgstr ""
+
+#: lib/API/JSON/v1/Newsletters.php:460 lib/API/JSON/v1/StatisticsExport.php:197
+msgid "Unsupported export format. Use csv or xlsx."
+msgstr ""
+
+#: lib/API/JSON/v1/Newsletters.php:451
+msgid "No newsletters selected for export."
+msgstr ""
+
+#: lib/API/JSON/v1/Newsletters.php:445
+msgid "Bulk statistics export requires a MailPoet plan with detailed analytics."
+msgstr ""
+
+#: views/settings_translations.html:113
+msgid "After 12 months"
+msgstr "Después de 12 meses"
+
+#: views/settings_translations.html:112
+msgid "After 90 days"
+msgstr ""
+
+#: views/settings_translations.html:111
+msgid "After 30 days (default)"
+msgstr ""
+
+#: views/settings_translations.html:110
+msgid "After 7 days"
+msgstr ""
+
+#: views/settings_translations.html:109
+msgid "The rendered HTML of sent emails is stored to power the \"View in browser\" link. Purging it for old sends reduces database size. If purged, the \"View in browser\" page for old sends will re-render from the original template."
+msgstr ""
+
+#: views/settings_translations.html:108
+msgid "Purge rendered email body from old sends"
+msgstr ""
+
+#: views/segments/translations.html:42
+msgctxt "Appended after the list name on the Lists page to indicate that the list is not shown on the Manage Subscription page"
+msgid "(private)"
+msgstr ""
+
+#: views/form/editor.html:86
+msgid "Delay and Exit-intent display are disabled in \"On click\" mode."
+msgstr ""
+
+#: views/form/editor.html:85
+msgid "Examples: #signup-button, .open-newsletter-popup, a[href=\"#newsletter\"]"
+msgstr ""
+
+#: views/form/editor.html:84
+msgid "Click trigger selector"
+msgstr ""
+
+#: views/form/editor.html:83
+msgid "On click"
+msgstr ""
+
+#: views/form/editor.html:82
+msgid "On page load"
+msgstr ""
+
+#: views/form/editor.html:81
+msgid "How should this popup open?"
+msgstr ""
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:798
+msgid "Encourage customers to rebook after their booking is completed."
+msgstr "Anima a los clientes a volver a reservar una vez que hayan completado su reserva."
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:797
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:804
+msgid "Next booking nudge"
+msgstr "Recordatorio de la próxima reserva"
 
 #: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:775
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:782
-msgid "Next booking nudge"
-msgstr ""
-
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:753
 msgid "Ask for feedback after a booking is completed."
-msgstr ""
+msgstr "Pide opiniones una vez completada la reserva."
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:774
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:781
+msgid "Post-booking review request"
+msgstr "Solicitud de valoración tras la reserva"
 
 #: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:752
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:759
-msgid "Post-booking review request"
-msgstr ""
-
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:730
 msgid "Send a series of emails after a booking is created to help customers prepare for their visit."
-msgstr ""
+msgstr "Envía una serie de correos electrónicos tras realizar una reserva para ayudar a los clientes a prepararse para su visita."
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:751
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:758
+msgid "Educational drip after booking"
+msgstr "Contenido educativo tras la reserva"
 
 #: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:729
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:736
-msgid "Educational drip after booking"
-msgstr ""
-
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:707
 msgid "Send a reminder before a booking starts. Customize the timing in the trigger settings."
-msgstr ""
+msgstr "Envía un recordatorio antes de que comience la reserva. Personaliza el momento en la configuración de los avisos."
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:728
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:735
+msgid "Pre-visit reminder"
+msgstr "Recordatorio previo a la visita"
 
 #: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:706
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:713
-msgid "Pre-visit reminder"
-msgstr ""
-
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:684
 msgid "Send a confirmation email after a new booking is created."
-msgstr ""
+msgstr "Envía un correo electrónico de confirmación tras crear una nueva reserva."
+
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:705
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:712
+msgid "Follow-up after a new booking"
+msgstr "Seguimiento tras una nueva reserva"
 
 #: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:683
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:690
-msgid "Follow-up after a new booking"
-msgstr ""
-
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:661
 msgid "Remind customers who left a booking in their cart to complete their reservation."
-msgstr ""
+msgstr "Recuerda a los clientes que han dejado una reserva en el carrito que la completen."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:660
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:667
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:682
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:689
 msgid "Abandoned booking reminder"
-msgstr ""
+msgstr "Recordatorio de reserva abandonada"
 
 #: lib/Twig/Functions.php:381
 msgid "Poor"
-msgstr "Pobre"
+msgstr "Bajo"
 
 #. translators: %s is the name of the email campaign.
 #: lib/Cron/Workers/StatsNotifications/Worker.php:139
 msgid "Campaign performance summary: %s"
-msgstr ""
+msgstr "Resumen del rendimiento de la campaña: %s"
 
 #: lib/Cron/Workers/StatsNotifications/AutomatedEmails.php:125
 msgid "Your monthly automation stats are in!"
-msgstr ""
+msgstr "¡Ya están disponibles tus estadísticas mensuales de automatización!"
 
 #: views/emails/statsNotificationLayout.html:140
 msgid "Manage email preference"
-msgstr ""
+msgstr "Gestionar preferencias de correo electrónico"
 
 #: views/emails/statsNotificationLayout.html:134
 msgid "All Rights Reserved."
-msgstr ""
+msgstr "Todos los derechos reservados."
 
 #: views/emails/statsNotificationGarden.html:273
 msgid "View full campaign report"
-msgstr ""
+msgstr "Ver el informe completo de la campaña"
 
 #: views/emails/statsNotificationGarden.html:42
 msgid "Here's how your campaign \"%s\" performed in the first 24 hours."
-msgstr ""
+msgstr "A continuación te mostramos los resultados de tu campaña \"%s\" durante las primeras 24 horas."
 
 #: views/emails/statsNotificationGarden.html:25
 msgid "Your campaign stats"
-msgstr ""
+msgstr "Estadísticas de tu campaña"
 
 #: views/emails/statsNotificationAutomatedEmailsGarden.html:312
 msgid "View automation report"
-msgstr ""
+msgstr "Ver informe de automatización"
 
 #: views/emails/statsNotificationAutomatedEmailsGarden.html:188
 #: views/emails/statsNotificationGarden.html:149
@@ -107,11 +444,11 @@ msgstr "Abierto por máquina"
 
 #: views/emails/statsNotificationAutomatedEmailsGarden.html:44
 msgid "Here's a summary of how your active automations performed this month."
-msgstr ""
+msgstr "A continuación te ofrecemos un resumen del rendimiento de tus automatizaciones activas durante este mes."
 
 #: views/emails/statsNotificationAutomatedEmailsGarden.html:25
 msgid "Your monthly automation stats"
-msgstr ""
+msgstr "Tus estadísticas mensuales de automatización"
 
 #: lib/WooCommerce/Emails/Templates/emails/marketing-confirmation.php:35
 #: lib/WooCommerce/Emails/Templates/emails/plain/marketing-confirmation.php:30
@@ -361,7 +698,7 @@ msgstr "¡Buenas noticias! Tu carrito sigue aquí. ¿Y lo mejor? Puedes obtener 
 msgid "We Saved Your Cart + Little Surprise"
 msgstr "Nosotros salvamos tu carrito + pequeña sorpresa"
 
-#: lib/Config/Menu.php:563
+#: lib/Config/Menu.php:578
 msgid "Automation Flow"
 msgstr "Flujo de automatización"
 
@@ -586,7 +923,7 @@ msgstr "Ya has hecho lo más difícil: encontrar algo fantástico. Ahora es el m
 msgid "Don‘t let this gem slip away"
 msgstr "No dejes escapar esta joya."
 
-#: lib/Config/Menu.php:553
+#: lib/Config/Menu.php:568
 msgid "Automation Preview"
 msgstr "Vista previa de la automatización"
 
@@ -746,11 +1083,11 @@ msgstr "Marketing"
 msgid "Activation Link"
 msgstr "Enlace de activación"
 
-#: views/settings_translations.html:111
+#: views/settings_translations.html:117
 msgid "Use the alpha block email editor for creating and editing automation newsletters. Note: newsletters created with this editor will not be visible in the classic editor."
 msgstr "Utiliza el editor de correo electrónico de bloque alfa para crear y editar boletines de automatización. Nota: Los boletines creados con este editor no serán visibles en el editor clásico."
 
-#: views/settings_translations.html:110
+#: views/settings_translations.html:116
 msgid "Use block email editor for automation emails"
 msgstr "Utiliza el editor de correo electrónico en bloque para correos electrónicos de automatización"
 
@@ -762,84 +1099,84 @@ msgstr "Los visitantes que comentan en una entrada pueden suscribirse a tu lista
 msgid "Active subscriptions count"
 msgstr "Número de suscripciones activas"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:638
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:660
 msgid "Re-engage former subscribers by showing what’s new and why it’s worth coming back."
 msgstr "Vuelve a involucrar a antiguos suscriptores mostrándoles novedades y por qué vale la pena volver."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:637
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:644
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:659
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:666
 msgid "Win back churned subscribers"
 msgstr "Recupera suscriptores abandonados"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:615
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:637
 msgid "Check in with customers after their trial ends. Encourage them to keep enjoying the benefits of their subscription."
 msgstr "Contacta con tus clientes al finalizar su periodo de prueba. Anímalos a seguir disfrutando de los beneficios de su suscripción."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:614
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:621
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:636
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:643
 msgid "Follow up when trial ends"
 msgstr "Seguimiento cuando finalice la prueba"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:592
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:614
 msgid "Reach out to subscribers who canceled and ask for their feedback to help improve your service."
 msgstr "Comunícate con los suscriptores que cancelaron y solicita sus comentarios para ayudarte a mejorar tu servicio."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:591
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:598
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:613
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:620
 msgid "Follow up on churned subscription"
 msgstr "Seguimiento de suscripciones canceladas"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:569
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:591
 msgid "Help customers fix failed payments and continue their subscription without disruption."
 msgstr "Ayuda a los clientes a solucionar pagos fallidos y continuar con su suscripción sin interrupciones."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:568
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:575
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:590
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:597
 msgid "Follow up after failed renewal"
 msgstr "Seguimiento tras una renovación fallida"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:546
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:568
 msgid "Reinforce the value of your subscription by reminding customers what they’re getting after every renewal."
 msgstr "Refuerza el valor de su suscripción recordándoles a los clientes lo que obtendrán después de cada renovación."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:545
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:552
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:567
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:574
 msgid "Follow up after a subscription renewal"
 msgstr "Seguimiento después de una renovación de suscripción"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:523
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:545
 msgid "Thank new subscribers and let them know what to expect. A warm welcome goes a long way."
 msgstr "Agradece a tus nuevos suscriptores e infórmeles qué esperar. Una cálida bienvenida es muy importante."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:522
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:529
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:544
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:551
 msgid "Follow up after a subscription purchase"
 msgstr "Seguimiento después de la compra de una suscripción"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:500
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:522
 msgid "Reach out to unhappy customers and show you care. Offer help or gather more feedback to improve."
 msgstr "Contacta a los clientes insatisfechos y demuéstrales que te importan. Ofrece ayuda o recopila más comentarios para mejorar."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:499
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:506
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:521
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:528
 msgid "Follow up on a negative review (1-2 stars)"
 msgstr "Seguimiento de una reseña negativa (1-2 estrellas)"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:477
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:499
 msgid "Thank your happy customers for their feedback and let them know you appreciate their support."
 msgstr "Agradece a tus clientes satisfechos por sus comentarios y hazles saber que aprecias su apoyo."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:476
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:483
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:498
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:505
 msgid "Follow up on a positive review (4-5 stars)"
 msgstr "Seguimiento de una reseña positiva (4-5 estrellas)"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:454
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:476
 msgid "Encourage your customers to leave a review a few days after their purchase. Show them their opinion matters."
 msgstr "Anima a tus clientes a dejar una reseña unos días después de su compra. Demuéstrales que su opinión importa."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:453
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:460
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:475
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:482
 msgid "Ask to leave a review post-purchase"
 msgstr "Solicite dejar una reseña después de la compra"
 
@@ -1155,19 +1492,19 @@ msgstr "Hemos procesado correctamente tu pedido y ya está en camino."
 msgid "Customer buys from a tag"
 msgstr "Cliente compra desde una etiqueta"
 
-#: views/settings_translations.html:127
+#: views/settings_translations.html:133
 msgid "Protect WordPress and WooCommerce registration pages with a CAPTCHA."
 msgstr "Proteger las páginas de registro de WordPress y de WooCommerce con un CAPTCHA."
 
-#: views/settings_translations.html:126
+#: views/settings_translations.html:132
 msgid "Protect WordPress registration pages with a CAPTCHA."
 msgstr "Proteger las páginas de registro de WordPress con un CAPTCHA."
 
-#: views/settings_translations.html:125
+#: views/settings_translations.html:131
 msgid "Protect registration forms"
 msgstr "Proteger formas de registro"
 
-#: views/settings_translations.html:114
+#: views/settings_translations.html:120
 msgid "Protect your MailPoet forms against spam signups"
 msgstr "Protege tus formularios de MailPoet contra spam de registros"
 
@@ -1270,15 +1607,15 @@ msgstr "CAPTCHA no válido. Inténtalo de nuevo."
 msgid "For a limited time, save 40% when you switch to (or upgrade) an annual plan — no coupon needed. Offer ends at 3 pm UTC, December 3, 2024."
 msgstr "Por tiempo limitado, ahorra un 40% al cambiarte a un plan anual (o subirlo), sin necesidad de un cupón. La oferta finaliza a las 3:00 p.m. (UTC) del 3 de diciembre del 2024."
 
-#: views/form/editor.html:106
+#: views/form/editor.html:112
 msgid "When needed, use [link]PHP[/link] or an [link]iFrame[/link] HTML element."
 msgstr "Cuando lo necesites, usa [link]PHP[/link] o un elemento HTML [link]iFrame[/link]."
 
-#: views/form/editor.html:105
+#: views/form/editor.html:111
 msgid "You can also use a block on any page or post, or this shortcode if you prefer [shortcode]."
 msgstr "También puedes utilizar un bloque en cualquier página o entrada, o este shortcode si lo prefieres [shortcode]."
 
-#: views/form/editor.html:104
+#: views/form/editor.html:110
 msgid "You can add this form to your site using the [link]site editor[/link] (new tab)."
 msgstr "Puedes añadir este formulario a tu sitio mediante el [link]editor del sitio[/link] (nueva pestaña)."
 
@@ -1365,7 +1702,7 @@ msgid "CAPTCHA verification failed."
 msgstr "Error de verificación del CAPTCHA"
 
 #. translators: %s is an error message.
-#: lib/API/MP/v1/Subscribers.php:196
+#: lib/API/MP/v1/Subscribers.php:230
 msgid "Failed to update subscriber: %s"
 msgstr "Error al actualizar al suscriptor: %s"
 
@@ -1482,23 +1819,23 @@ msgctxt "Block pattern category"
 msgid "Welcome"
 msgstr "Bienvenido"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:366
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:367
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:400
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:401
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:434
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:435
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:388
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:389
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:422
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:423
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:456
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:457
 msgid "Important information about your order"
 msgstr "Información importante sobre tu pedido"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:385
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:392
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:407
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:414
 msgid "Purchased a product with a tag"
 msgstr "Compró un producto con una etiqueta"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:352
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:386
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:420
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:374
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:408
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:442
 msgid "Share care instructions or simply thank the customer for making an order."
 msgstr "Compartir las instrucciones de cuidado o simplemente agradecer al cliente que haya hecho un pedido."
 
@@ -1612,16 +1949,16 @@ msgstr "Total en carrito"
 msgid "WooCommerce abandoned cart"
 msgstr "Carrito de WooCommerce abandonado"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:307
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:329
 msgid "Looks like you forgot something"
 msgstr "Parece que has olvidado algo"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:271
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:293
 msgid "Rekindle the relationship with past customers by reminding them of their favorite products and showcasing what’s new, encouraging a return to your brand."
 msgstr "Reaviva la relación con antiguos clientes recordándoles sus productos favoritos y mostrándoles las novedades, animándoles a volver a tu marca."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:270
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:277
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:292
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:299
 msgid "Win back customers"
 msgstr "Recupera clientes"
 
@@ -1668,9 +2005,13 @@ msgstr "Lamentamos que te vayas. ¿Podrías contarnos más sobre por qué estás
 msgid "New Email"
 msgstr "Nuevo Correo Electrónico"
 
-#: lib/API/JSON/v1/Newsletters.php:202
+#: lib/API/JSON/v1/Newsletters.php:222
 msgid "The sender address is not an authorized sender domain."
 msgstr "La dirección del remitente no es un dominio de remitente autorizado."
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:147
+msgid "Campaign name"
+msgstr "Nombre de la campaña"
 
 #: lib/Util/Notices/SenderDomainAuthenticationNotices.php:182
 msgid "Authenticate domain"
@@ -1978,61 +2319,51 @@ msgstr "El cliente compra en una categoría"
 msgid "Customer buys a product"
 msgstr "El cliente compra un producto"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:306
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:328
 msgid "Abandoned cart"
 msgstr "Carrito abandonado"
 
-#: views/settings_translations.html:109
+#: views/settings_translations.html:115
 msgid "E.g. Google Fonts in the Form and Email editor and WordPress.com to get help. When disabled, you can still reach support at [link]www.mailpoet.com/support/[/link]."
 msgstr "Por ejemplo, Google Fonts en el editor de formularios y correos electrónicos y WordPress.com para obtener ayuda. Cuando está desactivado, aún puedes contactar con el servicio de asistencia en [link]www.mailpoet.com/support/[/link]."
 
-#: lib/API/JSON/v1/SubscriberStats.php:74
+#: lib/API/JSON/v1/SubscriberStats.php:106
 msgid "Lifetime"
 msgstr "De por vida"
-
-#. translators: table header meaning 12 months
-#: lib/API/JSON/v1/SubscriberStats.php:73
-msgid "12(m)"
-msgstr "12(m)"
-
-#. translators: table header meaning 30 days
-#: lib/API/JSON/v1/SubscriberStats.php:71
-msgid "30(d)"
-msgstr "30(d)"
 
 #: lib/Automation/Integrations/WooCommerce/Fields/OrderFieldsFactory.php:420
 msgid "Subscription"
 msgstr "Suscripción"
 
-#: views/segments/translations.html:155
+#: views/segments/translations.html:156
 msgid "Search coupon codes"
 msgstr "Buscar códigos de cupón"
 
-#: views/segments/translations.html:150
+#: views/segments/translations.html:151
 msgid "reviews"
 msgstr "valoraciones"
 
-#: views/segments/translations.html:139
+#: views/segments/translations.html:140
 msgid "5 star"
 msgstr "5 estrellas"
 
-#: views/segments/translations.html:138
+#: views/segments/translations.html:139
 msgid "4 star"
 msgstr "4 estrellas"
 
-#: views/segments/translations.html:137
+#: views/segments/translations.html:138
 msgid "3 star"
 msgstr "3 estrellas"
 
-#: views/segments/translations.html:136
+#: views/segments/translations.html:137
 msgid "2 star"
 msgstr "2 estrellas"
 
-#: views/segments/translations.html:135
+#: views/segments/translations.html:136
 msgid "1 star"
 msgstr "1 estrella"
 
-#: views/segments/translations.html:134
+#: views/segments/translations.html:135
 msgid "any"
 msgstr "cualquiera"
 
@@ -2060,39 +2391,39 @@ msgstr "Acción requerida: ¡Actualiza tu plan!"
 msgid "Action required: Upgrade your plan for more than [subscribersLimit] subscribers!"
 msgstr "Acción requerida: ¡Actualiza tu plan para más de [subscribersLimit] suscriptores!"
 
-#: views/segments/translations.html:106
+#: views/segments/translations.html:107
 msgid "over all time"
 msgstr "desde el inicio"
 
-#: views/segments/translations.html:94
+#: views/segments/translations.html:95
 msgid "Last sending date"
 msgstr "Última fecha de envío"
 
-#: views/segments/translations.html:93
+#: views/segments/translations.html:94
 msgid "Last purchase date"
 msgstr "Última fecha de compra"
 
-#: views/segments/translations.html:92
+#: views/segments/translations.html:93
 msgid "Last page view date"
 msgstr "Fecha de la última página vista"
 
-#: views/segments/translations.html:91
+#: views/segments/translations.html:92
 msgid "Last open date"
 msgstr "Última fecha de apertura"
 
-#: views/segments/translations.html:90
+#: views/segments/translations.html:91
 msgid "Last engagement date"
 msgstr "Última fecha de participación"
 
-#: views/segments/translations.html:89
+#: views/segments/translations.html:90
 msgid "Last click date"
 msgstr "Fecha del último clic"
 
-#: views/segments/translations.html:102
+#: views/segments/translations.html:103
 msgid "on or after"
 msgstr "en o después"
 
-#: views/segments/translations.html:100
+#: views/segments/translations.html:101
 msgid "on or before"
 msgstr "en o antes"
 
@@ -2101,7 +2432,7 @@ msgstr "en o antes"
 msgid "Customer"
 msgstr "Cliente"
 
-#: lib/Config/Menu.php:403
+#: lib/Config/Menu.php:418
 msgctxt "lists per page (screen options)"
 msgid "Number of lists per page"
 msgstr "Número de listas por página"
@@ -2110,41 +2441,45 @@ msgstr "Número de listas por página"
 msgid "This tag does not exist."
 msgstr "Esta etiqueta no existe."
 
-#: views/segments/translations.html:132
+#: views/segments/translations.html:133
 msgid "Search automations"
 msgstr "Buscar automatizaciones"
 
-#: views/segments/translations.html:131
+#: views/segments/translations.html:132
 msgid "exited automation"
 msgstr "salió de la automatización"
 
-#: views/segments/translations.html:130
+#: views/segments/translations.html:131
 msgid "entered automation"
 msgstr "entró en la automatización"
 
-#: views/form/editor.html:130
+#: views/form/editor.html:136
 msgid "Select specific categories"
 msgstr "Seleccionar categorías específicas"
 
-#: views/form/editor.html:129
+#: views/form/editor.html:135
 msgid "Select specific tags"
 msgstr "Selecciona etiquetas específicas"
 
-#: views/form/editor.html:128
+#: views/form/editor.html:134
 msgid "Display on all post/product tag archives"
 msgstr "Mostrar en todos los archivos de etiquetas de entrada/producto"
 
-#: views/form/editor.html:126
+#: views/form/editor.html:132
 msgid "Display on all post/product category archives"
 msgstr "Mostrar en todos los archivos de categoría de entrada/producto"
 
-#: views/form/editor.html:87
+#: views/form/editor.html:93
 msgid "Display on the homepage"
 msgstr "Mostrar en la página de inicio"
 
-#: views/segments/translations.html:157
+#: views/segments/translations.html:158
 msgid "Search shipping methods"
 msgstr "Buscar métodos de envío"
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:157
+msgid "Orders"
+msgstr "Órdenes"
 
 #: lib/Config/PrivacyPolicy.php:82
 msgid "Cookie description: This cookie is used to track if a user has previously dismissed a specific form, preventing the re-display of the form until the cookie's expiration date. It is applicable for popup, slide-in, or fixed bar forms."
@@ -2166,7 +2501,11 @@ msgstr "Descripción de la cookie: El propósito de la cookie es rastrear el úl
 msgid "Below is a list of cookies that may be generated by MailPoet (note that some cookies are only utilized when WooCommerce is installed and activated):"
 msgstr "Debajo hay una lista de cookies que pueden ser generadas por MailPoet (algunas cookies solamente se usan cuando WooCommerce se instala y se activa):"
 
-#: lib/Config/Menu.php:533 lib/Config/Menu.php:534
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:155
+msgid "Revenue"
+msgstr "Ingresos"
+
+#: lib/Config/Menu.php:548 lib/Config/Menu.php:549
 msgid "Automation Analytics"
 msgstr "Analítica de la automatización"
 
@@ -2202,24 +2541,24 @@ msgstr "Fecha de pago"
 msgid "Created date"
 msgstr "Fecha de creación"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:328
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:350
 msgid "Encourage your potential customers to finalize their purchase when they have added items to their cart but haven’t finished the order yet. Offer a coupon code as a last resort to convert them to customers."
 msgstr "Anima a tus clientes potenciales a finalizar su compra cuando hayan añadido artículos a su cesta pero aún no hayan terminado el pedido. Ofrece un código de cupón como último recurso para convertirlos en clientes."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:327
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:334
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:349
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:356
 msgid "Abandoned cart campaign"
 msgstr "Campaña de carritos abandonados"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:294
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:316
 msgid "Nudge your shoppers to complete the purchase after they have added a product to the cart but haven’t completed the order."
 msgstr "Anima a tus compradores a completar la compra después de que hayan añadido un producto al carrito pero no hayan completado el pedido."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:224
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:246
 msgid "Thank You for Choosing Us!"
 msgstr "¡Gracias por elegirnos!"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:223
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:245
 msgid "Thank you"
 msgstr "Gracias."
 
@@ -2378,6 +2717,7 @@ msgstr "Listas suscritas"
 msgid "Subscribed date"
 msgstr "Fecha de suscripción"
 
+#: lib/API/JSON/v1/SubscriberStats.php:176
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:172
 msgid "WooCommerce checkout"
 msgstr "Finalizar compra de WooCommerce"
@@ -2400,6 +2740,7 @@ msgstr "Administrador"
 msgid "Imported"
 msgstr "Importado"
 
+#: lib/API/JSON/v1/SubscriberStats.php:170
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:144
 msgid "API"
 msgstr "API"
@@ -2461,7 +2802,7 @@ msgstr "Método de envío:"
 msgid "This section shows details of MailPoet"
 msgstr "Esta sección muestra detalles de MailPoet"
 
-#: views/segments/translations.html:156
+#: views/segments/translations.html:157
 msgid "Search payment methods"
 msgstr "Buscar formas de pago"
 
@@ -2482,19 +2823,19 @@ msgstr "El código del cupón se generará automáticamente cuando se active est
 msgid "Duplicating of segment failed: %s"
 msgstr "Error al duplicar el segmento: %s"
 
-#: views/segments/translations.html:123
+#: views/segments/translations.html:124
 msgid "Search forms"
 msgstr "Buscar entre formas"
 
-#: views/segments/translations.html:113
+#: views/segments/translations.html:114
 msgid "subscribed via form"
 msgstr "suscrito via la forma"
 
-#: views/segments/translations.html:84
+#: views/segments/translations.html:85
 msgid "does not end with"
 msgstr "no termina con"
 
-#: views/segments/translations.html:82
+#: views/segments/translations.html:83
 msgid "does not start with"
 msgstr "no empieza con"
 
@@ -2605,37 +2946,37 @@ msgstr "cualquiera de"
 msgid "matches regex"
 msgstr "coincide con expresión regular"
 
-#: views/segments/translations.html:99
+#: views/segments/translations.html:100
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:36
 msgid "is not blank"
 msgstr "no está en blanco"
 
-#: views/segments/translations.html:98
+#: views/segments/translations.html:99
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:35
 msgid "is blank"
 msgstr "está en blanco"
 
-#: views/segments/translations.html:83
+#: views/segments/translations.html:84
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:34
 msgid "ends with"
 msgstr "termina con"
 
-#: views/segments/translations.html:81
+#: views/segments/translations.html:82
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:33
 msgid "starts with"
 msgstr "comienza con"
 
-#: views/segments/translations.html:72
+#: views/segments/translations.html:73
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:32
 msgid "does not contain"
 msgstr "no contiene"
 
-#: views/segments/translations.html:80
+#: views/segments/translations.html:81
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:30
 msgid "is not"
 msgstr "no es"
 
-#: views/segments/translations.html:79
+#: views/segments/translations.html:80
 #: lib/Automation/Integrations/Core/Filters/BooleanFilter.php:20
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:29
 msgid "is"
@@ -2673,7 +3014,7 @@ msgstr "Campo con clave '%s' no encontrado."
 msgid "Email with type 'automation' or 'automation_transactional' expected, '%s' given."
 msgstr "Correo con tipo 'automation' o 'automation_transactional' esperado, se obtuvo '%s'."
 
-#: views/segments/translations.html:109
+#: views/segments/translations.html:110
 msgctxt "Subscriber engagement score"
 msgid "engagement score"
 msgstr "puntaje de participación"
@@ -2724,11 +3065,11 @@ msgstr "Cliente de WooCommerce"
 msgid "This step can not be used with the selected trigger."
 msgstr "Este paso no se puede utilizar con el disparador seleccionado."
 
-#: views/segments/translations.html:144
+#: views/segments/translations.html:145
 msgid "less than or equal"
 msgstr "menor que o igual a"
 
-#: views/segments/translations.html:142
+#: views/segments/translations.html:143
 msgid "more than or equal"
 msgstr "mayor que o igual a"
 
@@ -2746,7 +3087,7 @@ msgstr "MailPoet requiere la versión %s de WooCommerce o posterior. Actualiza l
 msgid "minute(s)"
 msgstr "minuto(s)"
 
-#: lib/API/MP/v1/Subscribers.php:296
+#: lib/API/MP/v1/Subscribers.php:393
 msgid "This subscriber is already unsubscribed."
 msgstr "Este suscriptor ya está dado de baja."
 
@@ -3323,19 +3664,19 @@ msgstr "Enlace para darse de baja (sin confirmación)"
 msgid "The maximum execution time of %1$d seconds was exceeded by %2$d seconds. This task will resume during the next run."
 msgstr "Se ha superado en %2$d segundos el tiempo máximo de ejecución de %1$d segundos. Esta tarea se reanudará en la próxima ejecución."
 
-#: views/settings_translations.html:152
+#: views/settings_translations.html:158
 msgid "Don't yet have a plan? [link]Sign up for one[/link]."
 msgstr "¿Aún no tienes un plan? [link]Apúntate a uno[/link]."
 
-#: views/settings_translations.html:151
+#: views/settings_translations.html:157
 msgid "Already have a MailPoet plan? [link]Get your activation key[/link]."
 msgstr "¿Ya tienes un plan MailPoet? [link]Consigue tu clave de activación[/link]."
 
-#: views/settings_translations.html:150
+#: views/settings_translations.html:156
 msgid "Activate your [link]MailPoet plan[/link] to access advanced features like detailed analytics or subscriber segmentation, faster customer support and more."
 msgstr "Activa tu [link]plan de MailPoet[/link] para acceder a características avanzadas como análisis detallados o segmentación de suscriptores, atención al cliente más rápida y mucho más."
 
-#: views/settings_translations.html:149
+#: views/settings_translations.html:155
 msgid "MailPoet Activation Key"
 msgstr "Clave de activación de MailPoet"
 
@@ -3351,7 +3692,7 @@ msgstr "Conecta tu sitio con MailPoet y empieza a enviar gratis. Llega a las ban
 msgid "Get ready to send your first campaign."
 msgstr "Prepárate para enviar tu primera campaña."
 
-#: lib/Config/Menu.php:228 lib/Config/Menu.php:229
+#: lib/Config/Menu.php:230 lib/Config/Menu.php:231
 msgid "Home"
 msgstr "Inicio"
 
@@ -3363,66 +3704,66 @@ msgstr "Para ocultar una lista de la página Gestionar suscripción, ve a [link]
 msgid "Show this list on the \"Manage Subscription\" page"
 msgstr "Mostrar esta lista en la página \"Gestionar suscripción\""
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:293
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:300
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:315
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:322
 msgid "Abandoned cart reminder"
 msgstr "Recordatorio de carrito abandonado"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:247
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:254
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:269
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:276
 msgid "Thank loyal customers"
 msgstr "Agradecimiento a los clientes fieles"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:248
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:270
 msgid "These are your most important customers. Make them feel special by sending a thank you note for supporting your brand."
 msgstr "Estos son tus clientes más importantes. Haz que se sientan especiales enviándoles una nota de agradecimiento por apoyar tu marca."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:197
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:204
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:219
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:226
 msgid "Celebrate first-time buyers"
 msgstr "Celebrar los compradores primerizos"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:198
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:220
 msgid "Welcome your first-time customers by sending an email with a special offer for their next purchase. Make them feel appreciated within your brand."
 msgstr "Da la bienvenida a tus primeros clientes enviándoles un correo electrónico con una oferta especial para su próxima compra. Haz que se sientan apreciados dentro de tu marca."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:174
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:181
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:196
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:203
 msgid "Welcome series for new WordPress users"
 msgstr "Series de bienvenida para nuevos usuarios de WordPress"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:175
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:197
 msgid "Welcome new WordPress users to your site. Send an email immediately after a WordPress user registers. Send a follow-up email two days later with more in-depth information."
 msgstr "Da la bienvenida a tu sitio a los nuevos usuarios de WordPress. Envía un correo electrónico inmediatamente después de que un usuario de WordPress se registre. Envía un correo de seguimiento dos días después con información más detallada."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:151
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:158
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:173
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:180
 msgid "Welcome series for new subscribers"
 msgstr "Series de bienvenida para nuevos suscriptores"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:152
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:174
 msgid "Welcome new subscribers and start building a relationship with them. Send an email immediately after someone subscribes to your list to introduce your brand and a follow-up two days later to keep the conversation going."
 msgstr "Da la bienvenida a los nuevos suscriptores y empieza a construir una relación con ellos. Envía un correo electrónico inmediatamente después de que alguien se suscriba a tu lista para presentar tu marca y un seguimiento dos días después para mantener la conversación."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:121
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:128
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:143
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:150
 msgid "Welcome new WordPress users"
 msgstr "Dar la bienvenida a los nuevos usuarios de WordPress"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:122
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:144
 msgid "Send a welcome email when a new WordPress user registers to your website. Optionally, you can choose to send this email after a specified period."
 msgstr "Envía un correo electrónico de bienvenida cuando un nuevo usuario de WordPress se registra en tu web. Opcionalmente, puedes elegir enviar este correo electrónico después de un periodo determinado."
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:89
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:96
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:111
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:118
 msgid "Welcome new subscribers"
 msgstr "Dar la bienvenida a los nuevos suscriptores"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:90
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:112
 msgid "Send a welcome email when someone subscribes to your list. Optionally, you can choose to send this email after a specified period."
 msgstr "Envía un correo electrónico de bienvenida cuando alguien se suscribe a tu lista. Opcionalmente, puedes elegir enviar este correo electrónico después de un período determinado."
 
-#: lib/Settings/SettingsController.php:108
+#: lib/Settings/SettingsController.php:112
 msgid ""
 "Hello [subscriber:firstname | default:there],\n"
 "\n"
@@ -3448,7 +3789,7 @@ msgstr ""
 "\n"
 "<a target=\"_blank\" href=\"[site:homepage_url]\">[site:title]</a>"
 
-#: lib/Settings/SettingsController.php:96
+#: lib/Settings/SettingsController.php:100
 msgid "Confirm your subscription to [site:title]"
 msgstr "Confirma tu suscripción a [site:title]"
 
@@ -3581,15 +3922,15 @@ msgstr "Automatización no encontrada."
 msgid "Don't forget to include:<br /><br />[activation_link]Confirm your subscription.[/activation_link]<br /><br />Optional:<br /><br /> [lists_to_confirm] - comma separated subscriber's list names<br /><br />[subscriber:firstname | default: there] - Subscriber's first name, defaults to 'there' if not available<br /><br />[subscriber:lastname | default: there] - Subscriber's last name, defaults to 'there' if not available<br /><br />[subscriber:email] - Subscriber's email address<br /><br />[subscriber:count] - Total number of subscribers<br /><br />[site:title] - Your WordPress site title (currently '[current_site_title]')<br /><br />[site:homepage_link] - Link to your site's homepage."
 msgstr "No olvides incluir:<br /><br />[activation_link]Confirma tu suscripción.[/activation_link]<br /><br />Opcional:<br /><br /> [lists_to_confirm] - nombres de listas de suscriptores separados por comas<br /><br />[subscriber:firstname | default: suscriptor] - Nombre del suscriptor, por defecto \"suscriptor\" si no está disponible<br /><br />[subscriber:lastname | default: suscriptor] - Apellido del suscriptor, por defecto \"suscriptor\" si no está disponible<br /><br />[subscriber:email] - Dirección de correo electrónico del suscriptor<br /><br />[subscriber:count] - Número total de suscriptores<br /><br />[site:title] - El título de tu sitio WordPress (actualmente '[current_site_title]')<br /><br />[site:homepage_link] - Enlace a la página principal de tu sitio."
 
-#: lib/Config/Menu.php:543 lib/Config/Menu.php:544
+#: lib/Config/Menu.php:558 lib/Config/Menu.php:559
 msgid "Automation Templates"
 msgstr "Plantillas de automatización"
 
-#: lib/Config/Menu.php:523 lib/Config/Menu.php:524
+#: lib/Config/Menu.php:538 lib/Config/Menu.php:539
 msgid "Automation Editor"
 msgstr "Editor de automatización"
 
-#: lib/Config/Menu.php:492
+#: lib/Config/Menu.php:507
 msgid "Experimental Features"
 msgstr "Características experimentales"
 
@@ -3680,7 +4021,7 @@ msgctxt "block title"
 msgid "MailPoet Marketing Opt-in"
 msgstr "Opt-in de Marketing de MailPoet"
 
-#: views/segments/translations.html:129 lib/Config/Menu.php:513
+#: views/segments/translations.html:130 lib/Config/Menu.php:528
 msgid "Automations"
 msgstr "Automatizaciones"
 
@@ -3820,12 +4161,12 @@ msgid "[link1]Click here to start the authentication[/link1]."
 msgstr "[link1]Clic aquí para comenzar la autentificación[/link1]."
 
 #. translators: %d is the ID of the segment
-#: lib/API/MP/v1/Subscribers.php:474
+#: lib/API/MP/v1/Subscribers.php:571
 msgid "Can't unsubscribe from a list with ID '%d'."
 msgstr "No se puede anular la suscripción a la lista con ID %d."
 
 #. translators: %s is an error message
-#: lib/API/MP/v1/Subscribers.php:152 lib/API/MP/v1/Subscribers.php:206
+#: lib/API/MP/v1/Subscribers.php:170 lib/API/MP/v1/Subscribers.php:240
 msgid "Failed to save subscriber custom fields: %s"
 msgstr "Fallo al guardar los campos personalizados del suscriptor: %s"
 
@@ -3833,17 +4174,17 @@ msgstr "Fallo al guardar los campos personalizados del suscriptor: %s"
 msgid "To help your audience and MailPoet authenticate you as the domain owner, please add the following DNS records to your domain’s DNS and click “Verify the DNS records”. Please note that it may take up to 24 hours for DNS changes to propagate after you make the change. [link]Read the guide[/link]."
 msgstr "Para ayudar a tu audiencia y a MailPoet a autentificarte como propietario del dominio, añade los siguientes registros DNS a los DNS de tu dominio y haz clic en \"Verificar los registros DNS\". Ten en cuenta que los cambios de DNS pueden tardar hasta 24 horas en propagarse después de realizar el cambio. [link]Lee la guía[/link]."
 
-#: views/form/editor.html:202
+#: views/form/editor.html:208
 msgctxt "A label for the error message color"
 msgid "Error"
 msgstr "Error"
 
-#: views/form/editor.html:201
+#: views/form/editor.html:207
 msgctxt "A label for the success message color"
 msgid "Success"
 msgstr "Éxito"
 
-#: views/form/editor.html:199
+#: views/form/editor.html:205
 msgctxt "Settings in the divider block"
 msgid "Background"
 msgstr "Fondo"
@@ -3922,42 +4263,42 @@ msgid "Invalid status: %s"
 msgstr "Estado no válido: %s"
 
 #. translators: %s is the error message
-#: lib/API/MP/v1/Subscribers.php:389
+#: lib/API/MP/v1/Subscribers.php:486
 msgid "Subscriber added to lists, but confirmation email failed to send: %s"
 msgstr "El suscriptor se ha añadido a las listas, pero el correo electrónico de confirmación no se ha enviado: %s"
 
 #. translators: %s is an error message
-#: lib/API/MP/v1/Subscribers.php:374
+#: lib/API/MP/v1/Subscribers.php:471
 msgid "Subscriber added, but welcome email failed to send: %s"
 msgstr "Suscriptor añadido, pero no se ha podido enviar el correo de bienvenida: %s"
 
 #. translators: %s is the error message
-#: lib/API/MP/v1/Subscribers.php:250
+#: lib/API/MP/v1/Subscribers.php:347
 msgid "Failed to save a status of a subscriber : %s"
 msgstr "No se ha podido guardar el estado de un suscriptor : %s"
 
 #. translators: %d is the ID of the segment
-#: lib/API/MP/v1/Subscribers.php:471
+#: lib/API/MP/v1/Subscribers.php:568
 msgid "Can't subscribe to a list with ID '%d'."
 msgstr "No se puede suscribir a la lista con ID %d."
 
 #. translators: %d is the ID of the segment
-#: lib/API/MP/v1/Subscribers.php:461
+#: lib/API/MP/v1/Subscribers.php:558
 msgid "Can't subscribe to a WooCommerce Customers list with ID '%d'."
 msgstr "No se puede suscribir a la lista de clientes de WooCommerce con ID %d."
 
 #. translators: %d is the ID of the segment
-#: lib/API/MP/v1/Subscribers.php:451
+#: lib/API/MP/v1/Subscribers.php:548
 msgid "Can't subscribe to a WordPress Users list with ID '%d'."
 msgstr "No se puede suscribir a la lista de usuarios de WordPress con ID %d."
 
 #. translators: %d is the ID of the segment
-#: lib/API/MP/v1/Subscribers.php:464
+#: lib/API/MP/v1/Subscribers.php:561
 msgid "Can't unsubscribe from a WooCommerce Customers list with ID '%d'."
 msgstr "No se puede anular la suscripción de la lista de clientes de WooCommerce con el ID %d."
 
 #. translators: %d is the ID of the segment
-#: lib/API/MP/v1/Subscribers.php:454
+#: lib/API/MP/v1/Subscribers.php:551
 msgid "Can't unsubscribe from a WordPress Users list with ID '%d'."
 msgstr "No se puede anular la suscripción a la lista de usuarios de WordPress con ID %d."
 
@@ -4007,7 +4348,7 @@ msgid "All Tags"
 msgstr "Todas las etiquetas"
 
 #. translators: %s is an error message.
-#: lib/API/MP/v1/Subscribers.php:142
+#: lib/API/MP/v1/Subscribers.php:160
 msgid "Failed to add subscriber: %s"
 msgstr "No se ha podido añadir al suscriptor %s"
 
@@ -4019,17 +4360,16 @@ msgstr "Ver la configuración de MailPoet"
 msgid "Automation structure modification not supported."
 msgstr "No se admite la modificación de la estructura de automatización."
 
-#: views/segments/translations.html:121
+#: views/segments/translations.html:122
 msgctxt "Subscriber tag"
 msgid "tag"
 msgstr "etiqueta"
 
-#: views/form/editor.html:207 views/subscribers/importExport/import.html:141
-#: views/subscribers/subscribers.html:118
+#: views/form/editor.html:213 views/subscribers/importExport/import.html:141
 msgid "Add new tag"
 msgstr "Añadir nueva etiqueta"
 
-#: views/subscribers/subscribers.html:117
+#: views/subscribers/subscribers.html:116
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:210
 #: lib/Automation/Integrations/WooCommerce/Fields/OrderFieldsFactory.php:253
 msgid "Tags"
@@ -4054,15 +4394,15 @@ msgstr "Autorizar mi dirección de correo electrónico"
 msgid "Can‘t generate cron URL."
 msgstr "No se puede generar la URL del cron."
 
-#: views/settings_translations.html:121
+#: views/settings_translations.html:127
 msgid "Google reCAPTCHA v2 Invisible"
 msgstr "Google reCAPTCHA v2 Invisible"
 
-#: views/settings_translations.html:120
+#: views/settings_translations.html:126
 msgid "Google reCAPTCHA v2 Checkbox"
 msgstr "Casilla de verificación de Google reCAPTCHA v2"
 
-#: views/settings_translations.html:116
+#: views/settings_translations.html:122
 msgid "Please use the same reCAPTCHA type as in Google reCAPTCHA Settings."
 msgstr "Por favor, utiliza el mismo tipo de reCAPTCHA que en los ajustes de Google reCAPTCHA."
 
@@ -4077,6 +4417,10 @@ msgstr "Gestionar automatizaciones"
 #: lib/API/JSON/v1/Subscribers.php:225
 msgid "Sign-up confirmation is disabled in your [link]MailPoet settings[/link]. Please enable it to resend confirmation emails or update your subscriber’s status manually."
 msgstr "Se ha desactivado la confirmación de registro en los [link]ajustes de tu MailPoet[/link]. Por favor, activa el reenvío de correos de confirmación o actualiza el estado de tu suscriptor manualmente."
+
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:124
+msgid "Subscriber ID"
+msgstr "ID de suscriptor"
 
 #. translators: %1$s is the current parameter and %2$s a comma-separated list
 #. of the allowed types.
@@ -4104,22 +4448,22 @@ msgstr "Has enviado más correos electrónicos de los que permite tu plan de Mai
 msgid "Congratulations, you sent more than [emailVolumeLimit] emails this month!"
 msgstr "Felicidades, ¡enviaste más de [emailVolumeLimit] correos electrónicos este mes!"
 
-#: views/form/editor.html:98
+#: views/form/editor.html:104
 msgctxt "times selection should be in the end \"7 days\""
 msgid "%1s days"
 msgstr "%1s días"
 
-#: views/form/editor.html:97
+#: views/form/editor.html:103
 msgctxt "times selection should be in the end \"1 day\""
 msgid "1 day"
 msgstr "1 día"
 
-#: views/form/editor.html:96
+#: views/form/editor.html:102
 msgctxt "times selection"
 msgid "Always"
 msgstr "Siempre"
 
-#: views/form/editor.html:95
+#: views/form/editor.html:101
 msgctxt "Label on a selection of different times"
 msgid "Show form every"
 msgstr "Mostrar el formulario cada"
@@ -4129,15 +4473,15 @@ msgstr "Mostrar el formulario cada"
 msgid "You have sent more emails this month than your MailPoet plan includes, and sending has been temporarily paused. To continue sending with MailPoet Sending Service please [link]upgrade your plan[/link], or wait until sending is automatically resumed on %1$s."
 msgstr "Has enviado más correos electrónicos este mes de los que incluye tu plan de MailPoet, y el envío se ha detenido temporalmente. Para continuar enviando con el Servicio de Envío de MailPoet, [enlace]actualiza su plan[/enlace], o espera hasta que el envío se reanude automáticamente el %1$s."
 
-#: views/segments/translations.html:182 views/subscribers/subscribers.html:92
+#: views/segments/translations.html:183 views/subscribers/subscribers.html:91
 msgid "Upgrade"
 msgstr "Subir de plan"
 
-#: views/segments/translations.html:187 views/subscribers/subscribers.html:98
+#: views/segments/translations.html:188 views/subscribers/subscribers.html:97
 msgid "Upgrade your plan"
 msgstr "Mejora tu plan"
 
-#: views/segments/translations.html:183 views/subscribers/subscribers.html:94
+#: views/segments/translations.html:184 views/subscribers/subscribers.html:93
 #: lib/Util/Notices/PremiumFeaturesAvailableNotice.php:54
 msgid "Your current MailPoet plan includes advanced features, but they require the MailPoet Premium plugin to be installed and activated."
 msgstr "Tu plan actual de MailPoet incluye características avanzadas, pero se necesita que tengas instalado y activo el plugin de MailPoet Premium."
@@ -4183,55 +4527,55 @@ msgstr "enlaces cliqueados"
 msgid "After 12 months (default)"
 msgstr "Después de 12 meses (por default)"
 
-#: views/segments/translations.html:116
+#: views/segments/translations.html:117
 msgctxt "Dynamic segment creation: User selects this to use any WooCommerce Memberships filters"
 msgid "WooCommerce Memberships"
 msgstr "WooCommerce Memberships"
 
-#: views/segments/translations.html:117
+#: views/segments/translations.html:118
 msgid "Search membership plans"
 msgstr "Buscar planes de membresía"
 
-#: views/segments/translations.html:58
+#: views/segments/translations.html:59
 msgid "Email not sent yet!"
 msgstr "¡Correo electrónico aún no enviado!"
 
-#: views/segments/translations.html:57
+#: views/segments/translations.html:58
 msgid "All links"
 msgstr "Todos los enlaces"
 
-#: views/segments/translations.html:103
+#: views/segments/translations.html:104
 msgctxt "Meaning: \"Subscriber subscribed on a date other than the given date\""
 msgid "not on"
 msgstr "no en"
 
-#: views/segments/translations.html:101
+#: views/segments/translations.html:102
 msgctxt "Meaning: \"Subscriber subscribed on a given date\""
 msgid "on"
 msgstr "en"
 
-#: views/segments/translations.html:181
+#: views/segments/translations.html:182
 msgid "Your current MailPoet plan does not support advanced segments with multiple conditions. Upgrade to the MailPoet Business plan to more precisely target your emails based on how people engage with your business. [link]Learn more.[/link]"
 msgstr "Tu plan actual de MailPoet no permite segmentos avanzados con varias condiciones. Sube al plan MailPoet Premium para dirigir con más precisión tus correos electrónicos basándote en cómo se relaciona la gente con tu negocio. [link]Leer más.[/link]"
 
-#: views/segments/translations.html:163
+#: views/segments/translations.html:164
 msgid "Learn more."
 msgstr "Leer más."
 
-#: views/segments/translations.html:154
+#: views/segments/translations.html:155
 msgid "Search countries"
 msgstr "Buscar países"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:419
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:426
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:441
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:448
 msgid "Purchased in a category"
 msgstr "Comprado en esta categoría"
 
-#: views/segments/translations.html:60
+#: views/segments/translations.html:61
 msgid "Search user roles"
 msgstr "Buscar roles de usuario"
 
-#: views/segments/translations.html:59
+#: views/segments/translations.html:60
 msgid "Search emails"
 msgstr "Buscar correos electrónicos"
 
@@ -4239,40 +4583,40 @@ msgstr "Buscar correos electrónicos"
 msgid "Your current MailPoet plan does not support advanced segments. Please [link]upgrade to a MailPoet Premium plan[/link] to reactivate this segment."
 msgstr "Tu plan actual de MailPoet no es compatible con los segmentos avanzados. Por favor,  [link]mejora al plan MailPoet Premium [/link] para reactivar este segmento."
 
-#: lib/API/MP/v1/Subscribers.php:410
+#: lib/API/MP/v1/Subscribers.php:507
 msgid "A subscriber is required."
 msgstr "Se requiere un suscriptor."
 
-#: views/settings_translations.html:233
+#: views/settings_translations.html:239
 msgid "Basic – only use data your site already has about your subscribers. Disable email engagement and cookie-based tracking, and re-engagement emails."
 msgstr "Básico – sólo se usan datos de los suscriptores que tu sitio ya tiene. Se desactiva el seguimiento de engagement en correos electrónicos y en los correos de re-engagement."
 
-#: views/settings_translations.html:232
+#: views/settings_translations.html:238
 msgid "Partial – additionally track email engagement (opens, clicks). Disable cookie-based tracking."
 msgstr "Parcial – adicionalmente, se sigue el engagement en correos electrónicos (aperturas, clicks). Se desactiva el seguimiento basado en cookies."
 
-#: views/settings_translations.html:231
+#: views/settings_translations.html:237
 msgid "Full – additionally use browser cookies to improve the site and email engagement tracking and abandoned cart email accuracy."
 msgstr "Completo – se añade el uso de las cookies del navegador para mejorar el sitio, el seguimiento en correos electrónicos de engagement y la precisión de los correos de carrito abandonado."
 
-#: views/settings_translations.html:230
+#: views/settings_translations.html:236
 msgid "Choose the balance between subscriber privacy and deeper engagement insights that is right for your business."
 msgstr "Elige el equilibrio entre la privacidad del suscriptor y un mayor conocimiento de su involucración necesario para tu negocio."
 
-#: views/settings_translations.html:229
+#: views/settings_translations.html:235
 msgid "Engagement analytics tracking"
 msgstr "Seguimiento de analíticas de involucración"
 
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:351
-#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:358
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:373
+#: lib/Automation/Integrations/MailPoet/Templates/TemplatesFactory.php:380
 msgid "Purchased a product"
 msgstr "Compró un producto"
 
-#: views/segments/translations.html:120
+#: views/segments/translations.html:121
 msgid "Search lists"
 msgstr "Listas de búsquedas"
 
-#: views/segments/translations.html:112
+#: views/segments/translations.html:113
 msgid "subscribed to list"
 msgstr "suscritos a la lista"
 
@@ -4288,33 +4632,33 @@ msgstr "Se ha activado el seguimiento de apertura de correos electrónicos y de 
 msgid "Please select a type for the comparison."
 msgstr "Por favor, selecciona un tipo para la comparación."
 
-#: views/segments/translations.html:111
+#: views/segments/translations.html:112
 msgctxt "The result will be \"higher than 20 %\""
 msgid "{condition} {score} %"
 msgstr "{condition} {score} %"
 
-#: views/segments/translations.html:110
+#: views/segments/translations.html:111
 msgctxt "Placeholder for input: subscriber engagement score"
 msgid "score"
 msgstr "puntaje"
 
-#: views/segments/translations.html:78
+#: views/segments/translations.html:79
 msgid "not unknown"
 msgstr "no desconocido"
 
-#: views/segments/translations.html:77
+#: views/segments/translations.html:78
 msgid "unknown"
 msgstr "desconocido"
 
-#: views/segments/translations.html:70
+#: views/segments/translations.html:71
 msgid "not equals"
 msgstr "diferente a"
 
-#: views/segments/translations.html:68
+#: views/segments/translations.html:69
 msgid "lower than"
 msgstr "más pequeño que"
 
-#: views/segments/translations.html:67
+#: views/segments/translations.html:68
 msgid "higher than"
 msgstr "más grande que"
 
@@ -4370,7 +4714,7 @@ msgstr ""
 msgid "Confirm interest before deactivation"
 msgstr "Confirma la intención antes de la desactivación"
 
-#: views/form/editor.html:206
+#: views/form/editor.html:212
 msgid "Please save the form first!"
 msgstr "Por favor, ¡guarda el formulario antes!"
 
@@ -4422,7 +4766,7 @@ msgctxt "CTA button label"
 msgid "How can I clean my list?"
 msgstr "¿Cómo puedo limpiar mi lista?"
 
-#: views/segments/translations.html:185 views/subscribers/subscribers.html:96
+#: views/segments/translations.html:186 views/subscribers/subscribers.html:95
 #: lib/Util/Notices/PremiumFeaturesAvailableNotice.php:62
 msgid "Activate MailPoet Premium plugin"
 msgstr "Activar el plugin MailPoet Premium"
@@ -4435,11 +4779,11 @@ msgstr "Usar una dirección de correo electrónico diferente"
 msgid "Authorize this email address"
 msgstr "Autorizar esta dirección de correo electrónico"
 
-#: views/settings_translations.html:118
+#: views/settings_translations.html:124
 msgid "Built-in CAPTCHA (default)"
 msgstr "Captcha incorporado (por defecto)"
 
-#: views/settings_translations.html:115
+#: views/settings_translations.html:121
 msgid "Built-in CAPTCHA protects your subscription forms against bots. Alternatively, use reCAPTCHA by Google."
 msgstr "El CAPTCHA incorporado protege tus formularios de suscripción contra los bots. Como alternativa, utiliza reCAPTCHA de Google."
 
@@ -4452,12 +4796,16 @@ msgctxt "when was the last time the subscriber engaged with the website?"
 msgid "never"
 msgstr "nunca"
 
-#: views/subscribers/subscribers.html:77
+#: views/subscribers/subscribers.html:76
 msgctxt "Percentage of newsletters that were opened by a machine"
 msgid "Machine-opened"
 msgstr "Abierto por máquina"
 
-#: views/segments/translations.html:179
+#: views/subscribers/subscribers.html:21
+msgid "Last engagement"
+msgstr "Última involucración"
+
+#: views/segments/translations.html:180
 msgid "Due to email privacy protections, some opens may not be tracked. Consider using a different engagement metric."
 msgstr "Debido a las protecciones de privacidad de los correos electrónicos, algunas aperturas no se registran. Por favor, considera utlizar una métrica de involucración diferente."
 
@@ -4482,7 +4830,7 @@ msgstr "Agente de usuario"
 msgid "MailPoet Email Opens"
 msgstr "Aperturas de correo de MailPoet"
 
-#. translators: %1$s is a comma-seperated list of forms for which the segment
+#. translators: %1$s is a comma-separated list of forms for which the segment
 #. is used.
 #: lib/API/JSON/v1/Segments.php:208 lib/API/MP/v1/Segments.php:115
 msgctxt "Alert shown when trying to delete segment, when it is assigned to a form."
@@ -4516,25 +4864,20 @@ msgctxt "Text in unsubscribe link"
 msgid "Yes, unsubscribe me"
 msgstr "Sí, dame de baja"
 
-#: views/subscribers/subscribers.html:101
+#: views/subscribers/subscribers.html:100
 msgctxt "Table column label for count of subscriber actions"
 msgid "Count"
 msgstr "Cantidad"
 
-#: views/subscribers/subscribers.html:100
+#: views/subscribers/subscribers.html:99
 msgctxt "Table column label for date when subscriber action happened"
 msgid "Action on"
 msgstr "Acción el"
 
-#: views/subscribers/subscribers.html:99
+#: views/subscribers/subscribers.html:98
 msgctxt "Table column label for subscriber actions e.g. email open, link clicked"
 msgid "Action"
 msgstr "Acción"
-
-#: views/subscribers/subscribers.html:74
-msgctxt "This is a heading for the subscribers statistics page example: \"Stats: mailpoet@example.com\""
-msgid "Stats: %s"
-msgstr "Estadísticas: %s"
 
 #: views/subscribers/subscribers.html:65
 msgctxt "This is an action on the subscribers page"
@@ -4596,32 +4939,32 @@ msgctxt "Error message when importing addresses like postmaster@domain.com"
 msgid "%1$s [link]role-based addresses[/link] are not permitted: %2$s"
 msgstr "%1$s No se permiten las [link]direcciones basadas en rol [/link]: %2$s"
 
-#: views/settings_translations.html:157
+#: views/settings_translations.html:163
 msgctxt "Settings button to go to WooCommerce email editor"
 msgid "Open template editor"
 msgstr "Abrir el editor de plantillas"
 
-#: views/settings_translations.html:156
+#: views/settings_translations.html:162
 msgctxt "Setting for using our editor for WooCommerce email"
 msgid "You can use the MailPoet editor to customize the template used to send WooCommerce emails (notification for order processing, completed, ...)."
 msgstr "Puedes usar el editor de MailPoet para personalizar la plantilla utilizada para enviar correos electrónicos de WooCommerce (notificación para el procesamiento de pedidos, completado, ...)."
 
-#: views/settings_translations.html:155
+#: views/settings_translations.html:161
 msgctxt "Setting for using our editor for WooCommerce email"
 msgid "Use MailPoet to customize WooCommerce emails"
 msgstr "Usa MailPoet para personalizar los correos electrónicos de WooCommerce"
 
-#: views/settings_translations.html:141
+#: views/settings_translations.html:147
 msgctxt "In settings: \"Logging: Nothing\""
 msgid "Nothing"
 msgstr "Nada"
 
-#: views/settings_translations.html:140
+#: views/settings_translations.html:146
 msgctxt "In settings: \"Logging: Errors only\""
 msgid "Errors only"
 msgstr "Sólo los errores"
 
-#: views/settings_translations.html:139
+#: views/settings_translations.html:145
 msgctxt "In settings: \"Logging: Everything\""
 msgid "Everything"
 msgstr "Todo"
@@ -4676,47 +5019,47 @@ msgctxt "Unsubscribe pages customization link"
 msgid "[link]Learn more about customizing these pages.[/link]"
 msgstr "[link]Obtén más información sobre cómo personalizar estas páginas.[/link]"
 
-#: views/segments/translations.html:158
+#: views/segments/translations.html:159
 msgctxt "Dynamic segment creation: User selects this to use any woocommerce filters"
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: views/segments/translations.html:148
+#: views/segments/translations.html:149
 msgctxt "Appears together with `days` when creating a new WooCommerce segment based on the number of orders."
 msgid "in the last"
 msgstr "en los últimos"
 
-#: views/segments/translations.html:147
+#: views/segments/translations.html:148
 msgctxt "Appears together with `inTheLast` when creating a new WooCommerce segment based on the number of orders."
 msgid "days"
 msgstr "días"
 
-#: views/segments/translations.html:118
+#: views/segments/translations.html:119
 msgctxt "Dynamic segment creation: User selects this to use any WooCommerce Subscriptions filters"
 msgid "WooCommerce Subscriptions"
 msgstr "Suscripciones de WooCommerce"
 
-#: views/segments/translations.html:105
+#: views/segments/translations.html:106
 msgctxt "Meaning: \"Subscriber subscribed not in the last 3 days\""
 msgid "not in the last"
 msgstr "no en los últimos"
 
-#: views/segments/translations.html:104
+#: views/segments/translations.html:105
 msgctxt "Meaning: \"Subscriber subscribed in the last 3 days\""
 msgid "in the last"
 msgstr "en los últimos"
 
-#: views/segments/translations.html:64
+#: views/segments/translations.html:65
 msgctxt "The result will be \"in the last 5 days\""
 msgid "{timeframe} {days} days"
 msgstr "{timeframe} {days} días"
 
-#: views/segments/translations.html:63
+#: views/segments/translations.html:64
 msgctxt "The result will be \"more than 20 opens\""
 msgid "{condition} {opens} opens"
 msgstr "{condition} {opens} aperturas"
 
-#: views/segments/translations.html:43
+#: views/segments/translations.html:44
 msgctxt "number of subscribers in the plugin"
 msgid "%s MailPoet subscribers"
 msgstr "%s suscriptores de MailPoet"
@@ -4944,218 +5287,218 @@ msgctxt "Desktop browser preview mode"
 msgid "Desktop"
 msgstr "Escritorio"
 
-#: views/form/editor.html:200
+#: views/form/editor.html:206
 msgctxt "heading above the settings"
 msgid "Message Color"
 msgstr "Color del mensaje"
 
-#: views/form/editor.html:198
+#: views/form/editor.html:204
 msgctxt "Settings in the divider block"
 msgid "Divider Width"
 msgstr "Ancho del separador"
 
-#: views/form/editor.html:197
+#: views/form/editor.html:203
 msgctxt "Settings in the divider block"
 msgid "Divider Height"
 msgstr "Altura del separador"
 
-#: views/form/editor.html:196
+#: views/form/editor.html:202
 msgctxt "Setting in the divider block"
 msgid "Dotted"
 msgstr "Punteado"
 
-#: views/form/editor.html:195
+#: views/form/editor.html:201
 msgctxt "Setting in the divider block"
 msgid "Dashed"
 msgstr "Discontinuo"
 
-#: views/form/editor.html:194
+#: views/form/editor.html:200
 msgctxt "Setting in the divider block"
 msgid "Solid"
 msgstr "Sólido"
 
-#: views/form/editor.html:193
+#: views/form/editor.html:199
 msgctxt "Settings in the divider block (solid, dotted, …)"
 msgid "Divider Style"
 msgstr "Estilo del separador"
 
-#: views/form/editor.html:192
+#: views/form/editor.html:198
 msgctxt "How a background image will be rendered: scale, fit or tile"
 msgid "Tile"
 msgstr "Título"
 
-#: views/form/editor.html:191
+#: views/form/editor.html:197
 msgctxt "How a background image will be rendered: scale, fit or tile"
 msgid "Fit"
 msgstr "Ajuste"
 
-#: views/form/editor.html:190
+#: views/form/editor.html:196
 msgctxt "How a background image will be rendered: scale, fit or tile"
 msgid "Scale"
 msgstr "Escala"
 
-#: views/form/editor.html:189
+#: views/form/editor.html:195
 msgctxt "Settings in the spacer block"
 msgid "Enable Divider"
 msgstr "Activar separador"
 
-#: views/form/editor.html:188
+#: views/form/editor.html:194
 msgctxt "Settings in the spacer block"
 msgid "Height"
 msgstr "Alto"
 
-#: views/form/editor.html:187
+#: views/form/editor.html:193
 msgctxt "Heading in the font selection list for a list of custom fonts"
 msgid "Custom fonts"
 msgstr "Fuentes personalizadas"
 
-#: views/form/editor.html:186
+#: views/form/editor.html:192
 msgctxt "Heading in the font selection list: Arial, Times, ..."
 msgid "Standard fonts"
 msgstr "Fuentes estándar"
 
-#: views/form/editor.html:179
+#: views/form/editor.html:185
 msgctxt "Label for form field for custom input type"
 msgid "Select a field type"
 msgstr "Elige un tipo de campo"
 
-#: views/form/editor.html:178
+#: views/form/editor.html:184
 msgctxt "Label for form field for custom input name"
 msgid "Field name"
 msgstr "Nombre del campo"
 
-#: views/form/editor.html:177
+#: views/form/editor.html:183
 msgctxt "Label on form submit button."
 msgid "Create"
 msgstr "Crear"
 
-#: views/form/editor.html:172
+#: views/form/editor.html:178
 msgctxt "Textarea label"
 msgid "Custom text"
 msgstr "Texto personalizado"
 
-#: views/form/editor.html:168
+#: views/form/editor.html:174
 msgctxt "The name of the block in the editor"
 msgid "Divider / Spacer"
 msgstr "Divisor / Espaciador"
 
-#: views/form/editor.html:167
+#: views/form/editor.html:173
 msgctxt "Settings - if label should be displayed"
 msgid "Display label"
 msgstr "Mostrar etiqueta"
 
-#: views/form/editor.html:165
+#: views/form/editor.html:171
 msgctxt "settings for a label of an input"
 msgid "Label"
 msgstr "Etiqueta"
 
-#: views/form/editor.html:163
+#: views/form/editor.html:169
 msgctxt "a default value for a subscription form button"
 msgid "Subscribe!"
 msgstr "¡Suscríbete!"
 
-#: views/form/editor.html:142
+#: views/form/editor.html:148
 msgctxt "Number of rows in textarea"
 msgid "5 lines"
 msgstr "5 líneas"
 
-#: views/form/editor.html:141
+#: views/form/editor.html:147
 msgctxt "Number of rows in textarea"
 msgid "4 lines"
 msgstr "4 líneas"
 
-#: views/form/editor.html:140
+#: views/form/editor.html:146
 msgctxt "Number of rows in textarea"
 msgid "3 lines"
 msgstr "3 líneas"
 
-#: views/form/editor.html:139
+#: views/form/editor.html:145
 msgctxt "Number of rows in textarea"
 msgid "2 lines"
 msgstr "2 líneas"
 
-#: views/form/editor.html:138
+#: views/form/editor.html:144
 msgctxt "Number of rows in textarea"
 msgid "1 line"
 msgstr "1 línea"
 
-#: views/form/editor.html:124
+#: views/form/editor.html:130
 msgctxt "It is a placeholder in the select box - verb"
 msgid "Select"
 msgstr "Selección"
 
 #: views/form/templatesLegacy/settings/field_form.hbs:37
-#: views/form/editor.html:123
+#: views/form/editor.html:129
 msgctxt "Form input type"
 msgid "Select"
 msgstr "Selección"
 
-#: views/form/editor.html:117
+#: views/form/editor.html:123
 msgctxt "Text on the delete button"
 msgid "Delete this custom field"
 msgstr "Borrar este campo personalizado"
 
-#: views/form/editor.html:116
+#: views/form/editor.html:122
 msgctxt "Text on the save button"
 msgid "Update custom field"
 msgstr "Actualizar campo personalizado"
 
-#: views/form/editor.html:102
+#: views/form/editor.html:108
 msgctxt "Value in a selectbox with a list of animations"
 msgid "No Animation"
 msgstr "Sin animación"
 
-#: views/form/editor.html:100
+#: views/form/editor.html:106
 msgctxt "Label in the form placement section (Other form placements)"
 msgid "Shortcode & other"
 msgstr "Shortcode y otros"
 
-#: views/form/editor.html:99
+#: views/form/editor.html:105
 msgctxt "Text on a button to save and close a form"
 msgid "Close"
 msgstr "Cerrar"
 
-#: views/form/editor.html:94
+#: views/form/editor.html:100
 msgctxt "times selection should be in the end \"30 sec\""
 msgid "%1s sec"
 msgstr "%1s segundos"
 
-#: views/form/editor.html:93
+#: views/form/editor.html:99
 msgctxt "Placement of a slide in  form, on the left or right side of the page"
 msgid "right"
 msgstr "derecha"
 
-#: views/form/editor.html:92
+#: views/form/editor.html:98
 msgctxt "Placement of a slide in form, on the left or right side of the page"
 msgid "left"
 msgstr "izquierda"
 
-#: views/form/editor.html:91
+#: views/form/editor.html:97
 msgctxt "Placement of a fixed bar form, on top of the page or on the bottom"
 msgid "bottom"
 msgstr "abajo"
 
-#: views/form/editor.html:90
+#: views/form/editor.html:96
 msgctxt "Placement of a fixed bar form, on top of the page or on the bottom"
 msgid "top"
 msgstr "arriba"
 
-#: views/form/editor.html:89
+#: views/form/editor.html:95
 msgctxt "Placement of a fixed bar form, on top of the page or on the bottom"
 msgid "Position"
 msgstr "Posición"
 
-#: views/form/editor.html:88
+#: views/form/editor.html:94
 msgctxt "Label on a selection of different times"
 msgid "Display with a delay of"
 msgstr "Mostrar con un retraso de"
 
-#: views/form/editor.html:86
+#: views/form/editor.html:92
 msgctxt "This is a text on a switch if a form should be displayed bellow all posts"
 msgid "Display on all posts/products"
 msgstr "Mostrar en todas las entradas/productos"
 
-#: views/form/editor.html:85
+#: views/form/editor.html:91
 msgctxt "This is a text on a switch if a form should be displayed bellow all pages"
 msgid "Display on all pages"
 msgstr "Mostrar en todas las páginas"
@@ -5969,32 +6312,32 @@ msgctxt "title of an automatic email containing statistics (newsletter open rate
 msgid "Stats for email %s"
 msgstr "Estadísticas del correo electrónico %s"
 
-#: lib/Config/Populator.php:306
+#: lib/Config/Populator.php:307
 msgctxt "default email opt-in message displayed on checkout page for ecommerce websites"
 msgid "I would like to receive exclusive emails with discounts and product information"
 msgstr "Me gustaría recibir correos electrónicos exclusivos con descuentos e información de productos"
 
-#: lib/Config/Populator.php:305
+#: lib/Config/Populator.php:306
 msgctxt "default email opt-in message displayed on checkout page for ecommerce websites"
 msgid "Yes, I would like to be added to your mailing list"
 msgstr "Sí, me gustaría que me añadieras a tu lista de correo"
 
-#: lib/Config/Menu.php:428
+#: lib/Config/Menu.php:443
 msgctxt "segments per page (screen options)"
 msgid "Number of segments per page"
 msgstr "Número de segmentos por página"
 
-#: lib/Config/Menu.php:352
+#: lib/Config/Menu.php:354
 msgctxt "subscribers per page (screen options)"
 msgid "Number of subscribers per page"
 msgstr "Número de abonados por página"
 
-#: lib/Config/Menu.php:294
+#: lib/Config/Menu.php:296
 msgctxt "forms per page (screen options)"
 msgid "Number of forms per page"
 msgstr "Número de formularios por página"
 
-#: lib/Config/Menu.php:254
+#: lib/Config/Menu.php:256
 msgctxt "newsletters per page (screen options)"
 msgid "Number of newsletters per page"
 msgstr "Número de boletines por página"
@@ -6030,14 +6373,14 @@ msgctxt "Error code (inside parentheses)"
 msgid "code: %s"
 msgstr "código: %s"
 
-#. translators: %1$s is a comma-seperated list of emails for which the segment
+#. translators: %1$s is a comma-separated list of emails for which the segment
 #. is used.
 #: lib/API/JSON/v1/Segments.php:196 lib/API/MP/v1/Segments.php:102
 msgctxt "Alert shown when trying to delete segment, which is assigned to any automatic emails."
 msgid "List cannot be deleted because it’s used for %1$s email"
 msgstr "La lista no se puede borrar porque se utiliza para %1$s correos electrónicos"
 
-#. translators: %1$s is the name of the segment, %2$s is a comma-seperated
+#. translators: %1$s is the name of the segment, %2$s is a comma-separated
 #. list of emails for which the segment is used.
 #: lib/API/JSON/v1/DynamicSegments.php:222
 msgctxt "Alert shown when trying to delete segment, which is assigned to any automatic emails."
@@ -6052,33 +6395,34 @@ msgstr "Dirección de correo electrónico"
 msgid "Simply click on this link to stop receiving emails from us."
 msgstr "Simplemente haz clic en este enlace para dejar de recibir nuestros correos electrónicos."
 
-#: views/subscribers/subscribers.html:113
+#: views/subscribers/subscribers.html:112
 msgid "Read 20% or fewer of sent emails"
 msgstr "20% o menos de  los correos enviados han sido leídos"
 
-#: views/subscribers/subscribers.html:110
+#: views/subscribers/subscribers.html:109
 msgid "Read between 20 and 50% of sent emails"
 msgstr "Entre el 20 y el 50% de  los correos enviados han sido leídos"
 
-#: views/subscribers/subscribers.html:107
+#: views/subscribers/subscribers.html:106
 msgid "Read 50% or more of sent emails"
 msgstr "50% o más de los correos enviados han sido leídos"
 
-#: views/subscribers/subscribers.html:82
+#: views/subscribers/subscribers.html:81
 msgid "Need to add new fields, like a telephone number or street address? You can add custom fields by editing the subscription form on the Forms page."
 msgstr "¿Necesitas añadir nuevos campos, como un número de teléfono o la dirección postal? Se pueden añadir campos personalizados mediante la edición del formulario de suscripción en la página de formularios."
 
-#: views/subscribers/subscribers.html:80
+#: views/subscribers/subscribers.html:79
 msgid "Not opened"
 msgstr "No abierto"
 
 #: views/emails/statsNotificationAutomatedEmailsGarden.html:107
 #: views/emails/statsNotificationGarden.html:68
-#: views/subscribers/subscribers.html:79
+#: views/subscribers/subscribers.html:78
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:133
 msgid "Clicked"
 msgstr "Hecho clic"
 
-#: views/subscribers/subscribers.html:75
+#: views/subscribers/subscribers.html:74
 msgid "Sent email"
 msgstr "Correo electrónico enviado"
 
@@ -6129,6 +6473,10 @@ msgstr "¡Suscriptor actualizado correctamente!"
 #: views/subscribers/subscribers.html:34
 msgid "Unsubscribed on %1$s"
 msgstr "Dado de baja de la lista %1$s"
+
+#: views/subscribers/subscribers.html:24
+msgid "E-mail"
+msgstr "Correo electrónico"
 
 #: views/subscribers/importExport/import.html:138
 msgid "Update existing subscribers’ status to"
@@ -6411,261 +6759,261 @@ msgstr "Escoge una o varias listas"
 msgid "Yikes! Couldn't find any subscribers"
 msgstr "¡Vaya! No se pudo encontrar ningún suscriptor"
 
-#: views/settings_translations.html:227
+#: views/settings_translations.html:233
 msgid "or Cancel"
 msgstr "o cancela"
 
-#: views/settings_translations.html:226
+#: views/settings_translations.html:232
 msgid "The email has been sent! Check your inbox."
 msgstr "¡El correo electrónico ha sido enviado! Revisa tu correo."
 
-#: views/settings_translations.html:225
+#: views/settings_translations.html:231
 msgid "Yup, it works! You can start blasting away emails to the moon."
 msgstr "Sí, funciona. Ya puedes enviar hasta la luna tus correos."
 
-#: views/settings_translations.html:224
+#: views/settings_translations.html:230
 msgid "This is a Sending Method Test"
 msgstr "Esto es una prueba de método de envío"
 
-#: views/settings_translations.html:223
+#: views/settings_translations.html:229
 msgid "The email could not be sent. Make sure the option \"Email notifications\" has a FROM email address in the Basics tab."
 msgstr "No se pudo enviar el correo electrónico. Asegúrate de que la opción \"Avisos de correo electrónico\" tiene una dirección de correo electrónico en la pestaña Básico."
 
-#: views/settings_translations.html:222
+#: views/settings_translations.html:228
 msgid "Didn't receive the test email? Read our [link]quick guide[/link] to sending issues."
 msgstr "No has recibido el correo electrónico de respuesta. Lee nuestra [link]guía rápida[/link] para problemas de envío."
 
-#: views/settings_translations.html:221
+#: views/settings_translations.html:227
 msgid "Send a test email"
 msgstr "Enviar un correo electrónico de prueba"
 
-#: views/settings_translations.html:220
+#: views/settings_translations.html:226
 msgid "Test the sending method"
 msgstr "Probar el método de envío"
 
-#: views/settings_translations.html:219
+#: views/settings_translations.html:225
 msgid "SPF is set up in your DNS. Read your host's support documentation for more information."
 msgstr "SPF está configurado en tu DNS. Para más información, lee la documentación de soporte de tu alojamiento."
 
-#: views/settings_translations.html:218
+#: views/settings_translations.html:224
 msgid "This improves your delivery rate by verifying that you're allowed to send emails from your domain."
 msgstr "Esto mejora la velocidad de administración al verificar que se te permite enviar correos electrónicos desde tu dominio."
 
-#: views/settings_translations.html:217
+#: views/settings_translations.html:223
 msgid "SPF Signature (Highly recommended!)"
 msgstr "Firma SPF (¡Muy recomendable!)"
 
-#: views/settings_translations.html:216
+#: views/settings_translations.html:222
 msgid "Leave this option set to Yes. Only a tiny portion of SMTP services prefer Authentication to be turned off."
 msgstr "Deja esta opción en Sí. Sólo una pequeña parte de los servicios SMTP requerirán que se desactive la Autenticación."
 
-#: views/settings_translations.html:215
+#: views/settings_translations.html:221
 msgid "Authentication"
 msgstr "Autenticación"
 
-#: views/settings_translations.html:214
+#: views/settings_translations.html:220
 msgid "Secure Connection"
 msgstr "Conexión segura"
 
-#: views/settings_translations.html:213
+#: views/settings_translations.html:219
 msgid "Password"
 msgstr "Contraseña"
 
-#: views/settings_translations.html:212
+#: views/settings_translations.html:218
 msgid "Login"
 msgstr "Nombre de Usuario"
 
-#: views/settings_translations.html:211
+#: views/settings_translations.html:217
 msgid "API Key"
 msgstr "API Key"
 
-#: views/settings_translations.html:210
+#: views/settings_translations.html:216
 msgid "Secret Key"
 msgstr "Clave secreta"
 
-#: views/settings_translations.html:209
+#: views/settings_translations.html:215
 msgid "Access Key"
 msgstr "Clave de acceso"
 
-#: views/settings_translations.html:208
+#: views/settings_translations.html:214
 msgid "Region"
 msgstr "Región"
 
-#: views/settings_translations.html:207
+#: views/settings_translations.html:213
 msgid "SMTP Port"
 msgstr "Puerto SMTP"
 
-#: views/settings_translations.html:206
+#: views/settings_translations.html:212
 msgid "e.g.: smtp.mydomain.com"
 msgstr "por ejemplo:. \"smtp.midominio.com\""
 
-#: views/settings_translations.html:205
+#: views/settings_translations.html:211
 msgid "SMTP Hostname"
 msgstr "Nombre del alojamiento SMTP"
 
-#: views/settings_translations.html:204
+#: views/settings_translations.html:210
 msgid "<strong>Warning!</strong> You may break the terms of your web host or provider by sending more than the recommended emails per day. Contact your host if you want to send more."
 msgstr "<strong>¡Atención!</strong> Podrías violar los términos de uso de tu alojamiento web enviando más correos electrónicos al día de los recomendados. Contacta con tu alojamiento si quieres enviar más."
 
-#: views/settings_translations.html:203
+#: views/settings_translations.html:209
 msgid "That's %1$s emails per second. <strong>We highly recommend to send 1 email per second, at the absolute maximum.</strong> MailPoet needs at least one second to process and send a single email (on most hosts.) <strong>Alternatively, send with MailPoet, which can be up to 50 times faster.</strong>"
 msgstr "Eso son %1$s correos electrónicos por segundo. <strong>Es muy recomendable enviar 1 correo electrónico por segundo, como máximo (absoluto).</strong> MailPoet necesita al menos un segundo para procesar y enviar un solo correo electrónico (en la mayoría de los alojamientos.) <strong>Por otro lado, puedes mandarlo con MailPoet, que puede ser hasta 50 veces más rápido.</strong>"
 
-#: views/settings_translations.html:202
+#: views/settings_translations.html:208
 msgid "That's <strong>%1$s emails</strong> per day"
 msgstr "Eso son<strong>es %1$s correos electrónicos</strong> al día"
 
-#: views/settings_translations.html:197
+#: views/settings_translations.html:203
 msgid "%1$s emails"
 msgstr "%1$s correos electrónicos"
 
-#: views/settings_translations.html:195
+#: views/settings_translations.html:201
 msgid "I'll set my own frequency"
 msgstr "Voy a poner mi propia frecuencia"
 
-#: views/settings_translations.html:194
+#: views/settings_translations.html:200
 msgid "recommended"
 msgstr "recomendado"
 
-#: views/settings_translations.html:193
+#: views/settings_translations.html:199
 msgid "Recommended"
 msgstr "Recomendado"
 
-#: views/settings_translations.html:192
+#: views/settings_translations.html:198
 msgid "Sending frequency"
 msgstr "Frecuencia de envío"
 
-#: views/settings_translations.html:191
+#: views/settings_translations.html:197
 msgid "Not listed (default)"
 msgstr "No listado (por defecto)"
 
-#: views/settings_translations.html:190
+#: views/settings_translations.html:196
 msgid "Your web host"
 msgstr "Tu alojamiento web"
 
-#: views/settings_translations.html:189
+#: views/settings_translations.html:195
 msgid "Select your provider"
 msgstr "Seleccionar su proveedor"
 
-#: views/settings_translations.html:188
+#: views/settings_translations.html:194
 msgid "SMTP"
 msgstr "SMTP"
 
-#: views/settings_translations.html:187
+#: views/settings_translations.html:193
 msgid "Your web host / web server"
 msgstr "Tu proveedor de alojamiento web / servidor web"
 
-#: views/settings_translations.html:186
+#: views/settings_translations.html:192
 msgid "Method"
 msgstr "Método"
 
-#: views/settings_translations.html:185
+#: views/settings_translations.html:191
 msgid "Configure"
 msgstr "Configurar"
 
-#: views/settings_translations.html:184
+#: views/settings_translations.html:190
 msgid "Bounce handling is available, but only with an extra [link]add-on[/link]."
 msgstr "La gestión de rebote está disponible, pero sólo con un [link]complemento extra[/link]."
 
-#: views/settings_translations.html:183
+#: views/settings_translations.html:189
 msgid "Manual configuration of SPF and DKIM required."
 msgstr "Es necesaria la configuración manual de SPF y DKIM."
 
-#: views/settings_translations.html:182
+#: views/settings_translations.html:188
 msgid "Sending speed is limited by your host and/or your third-party (with a 2,000 per hour maximum)."
 msgstr "La velocidad de envío está limitada por tu servidor y/o por el servicio de terceros (con un máximo de 2.000 por hora)"
 
-#: views/settings_translations.html:181
+#: views/settings_translations.html:187
 msgid "Unless you're a pro, you’ll probably end up in spam."
 msgstr "A no ser que seas un profesional, probablemente acabarás en spam."
 
-#: views/settings_translations.html:180
+#: views/settings_translations.html:186
 msgid "Get a new plan"
 msgstr "Obtener un nuevo plan"
 
-#: views/settings_translations.html:179
+#: views/settings_translations.html:185
 msgid "Your key is not valid for MailPoet Sending Service."
 msgstr "Tu clave del servicio de envío de MailPoet no es válida."
 
-#: views/settings_translations.html:178
+#: views/settings_translations.html:184
 msgid "or via a third-party sender."
 msgstr "o mediante un servicio externo de envío."
 
-#: views/settings_translations.html:177
+#: views/settings_translations.html:183
 msgid "(not recommended!)"
 msgstr "(no recomendado)"
 
-#: views/settings_translations.html:176
+#: views/settings_translations.html:182
 msgid "Send emails via your host"
 msgstr "Enviar correos electrónicos mediante tu servidor"
 
-#: views/settings_translations.html:175
+#: views/settings_translations.html:181
 msgid "Other"
 msgstr "Otro"
 
-#: views/settings_translations.html:174
+#: views/settings_translations.html:180
 msgid "[link]enter your key[/link]"
 msgstr "[link]escribe tu clave[/link]"
 
-#: views/settings_translations.html:173
+#: views/settings_translations.html:179
 msgid "or"
 msgstr "o"
 
-#: views/settings_translations.html:172
+#: views/settings_translations.html:178
 msgid "Free up to 500 subscribers"
-msgstr ""
+msgstr "Gratis hasta 500 suscriptores"
 
-#: views/settings_translations.html:171
+#: views/settings_translations.html:177
 msgid "Activated"
 msgstr "Activado/a"
 
-#: views/settings_translations.html:168
+#: views/settings_translations.html:174
 msgid "Automatically remove invalid and bounced addresses (bounce handling) to keep your lists clean."
 msgstr "Eliminar automáticamente las direcciones no válidas o rebotadas (gestión de los rebotes) para mantener tus listas limpias."
 
-#: views/settings_translations.html:167
+#: views/settings_translations.html:173
 msgid "All emails are signed with SPF & DKIM."
 msgstr "Todos los correos se firman con SPF y DKIM."
 
-#: views/settings_translations.html:166
+#: views/settings_translations.html:172
 msgid "Super fast: send up to 50,000 emails per hour."
 msgstr "Super rápido: envía hasta 50.000 correos electrónicos por hora."
 
-#: views/settings_translations.html:165
+#: views/settings_translations.html:171
 msgid "Easy configuration: enter a key to activate the sending service."
 msgstr "Fácil configuración: escribe una clave para activar el servicio de envíos."
 
-#: views/settings_translations.html:164
+#: views/settings_translations.html:170
 msgid "Reach the inbox, not the spam box."
 msgstr "Llegó a la bandeja de entrada, no a la carpeta de spam."
 
-#: views/settings_translations.html:163
+#: views/settings_translations.html:169
 msgid "Solve all of your sending problems!"
 msgstr "¡Resuelve todos tus problemas de envío!"
 
-#: views/settings_translations.html:162
+#: views/settings_translations.html:168
 msgid "You're now sending with MailPoet!"
 msgstr "¡Ya estás enviando con MailPoet!"
 
-#: views/settings_translations.html:161
+#: views/settings_translations.html:167
 msgid "MailPoet Sending Service"
 msgstr "Servicio de envíos de MailPoet"
 
-#: views/settings_translations.html:159
+#: views/settings_translations.html:165
 msgid "Subscribe all my past customers to this list because they agreed to receive marketing emails from me."
 msgstr "Suscribir a todos los clientes anteriores a esta lista porque ya han aceptado recibir correos electrónicos promocionales de mi."
 
-#: views/settings_translations.html:158
+#: views/settings_translations.html:164
 msgid "Subscribe old WooCommerce customers"
 msgstr "Suscribir a los clientes de WooCommerce antiguos"
 
-#: views/segments/translations.html:184 views/subscribers/subscribers.html:95
+#: views/segments/translations.html:185 views/subscribers/subscribers.html:94
 #: lib/Util/Notices/PremiumFeaturesAvailableNotice.php:58
 msgid "Download MailPoet Premium plugin"
 msgstr "Descargar el plugin MailPoet Premium"
 
 #: views/subscribers/importExport/import.html:117
-#: views/settings_translations.html:153
+#: views/settings_translations.html:159
 msgid "Verify"
 msgstr "Verificar"
 
@@ -6673,95 +7021,95 @@ msgstr "Verificar"
 msgid "Activation key"
 msgstr "Clave de activación"
 
-#: views/settings_translations.html:147
+#: views/settings_translations.html:153
 msgid "(You can turn this feature off if it’s too many emails.)"
 msgstr "(Puedes desactivar esta funcionalidad si recibes demasiados correos electrónicos)"
 
-#: views/settings_translations.html:146
+#: views/settings_translations.html:152
 msgid "It’s been a popular feature request from our users, we hope you get lots of emails about all your new subscribers!"
 msgstr "Ha sido una funcionalidad muy solicitada por nuestros usuarios, ¡deseamos que tengas muchos correos electrónicos sobre tus nuevos usuarios!"
 
-#: views/settings_translations.html:145
+#: views/settings_translations.html:151
 msgid "Get notified when someone subscribes"
 msgstr "Recibe una aviso cuando alguien se suscriba"
 
-#: views/settings_translations.html:142
+#: views/settings_translations.html:148
 msgid "Are you sure? All of your MailPoet data will be permanently erased (newsletters, statistics, subscribers, etc.)."
 msgstr "¿Estás seguro? Todos sus datos MailPoet se borrarán de forma permanente (boletines, estadísticas, abonados, etc.)."
 
-#: views/settings_translations.html:138
+#: views/settings_translations.html:144
 msgid "See logs."
 msgstr "Ver los registros."
 
-#: views/settings_translations.html:137
+#: views/settings_translations.html:143
 msgid "Enables logging for diagnostics of plugin behavior."
 msgstr "Habilita el acceso para diagnóstico del comportamiento del plugin."
 
-#: views/settings_translations.html:136
+#: views/settings_translations.html:142
 msgid "Logging"
 msgstr "Accediendo"
 
-#: views/settings_translations.html:135
+#: views/settings_translations.html:141
 msgid "Reinstall now..."
 msgstr "Reinstalar ahora..."
 
-#: views/settings_translations.html:134
+#: views/settings_translations.html:140
 msgid "Want to start from the beginning? This will completely delete MailPoet and reinstall it from scratch. Remember: you will lose all of your data!"
 msgstr "¿Quieres empezar desde el principio? Esto eliminará por completo MailPoet y lo volverá a instalar desde cero. Recuerde: ¡Perderás todos sus datos!"
 
-#: views/settings_translations.html:133
+#: views/settings_translations.html:139
 msgid "Reinstall from scratch"
 msgstr "Instalar desde cero"
 
-#: views/settings_translations.html:132
+#: views/settings_translations.html:138
 msgid "Subscriber score recalculation has been scheduled and will start soon. It may take some time to complete."
 msgstr "La puntuación del suscriptor ha sido programada y comenzará muy pronto. Podría tardar un poco en completarse."
 
-#: views/settings_translations.html:131
+#: views/settings_translations.html:137
 msgid "Update now…"
 msgstr "Actualizar ahora..."
 
-#: views/settings_translations.html:130
+#: views/settings_translations.html:136
 msgid "MailPoet will recalculate subscriber engagement scores for all subscribers. This may take some time to complete."
 msgstr "MailPoet volverá a calcular las puntuaciones de involucración de todos los suscriptores. Esto podría tardar un poco."
 
-#: views/settings_translations.html:129
+#: views/settings_translations.html:135
 msgid "Recalculate Subscriber Scores"
 msgstr "Recalcular las puntuaciones de los suscriptores"
 
-#: views/settings_translations.html:128
+#: views/settings_translations.html:134
 msgid "Disable"
 msgstr "Desactivar"
 
-#: views/settings_translations.html:124
+#: views/settings_translations.html:130
 msgid "Please fill the reCAPTCHA keys."
 msgstr "Por favor, rellena tus claves reCAPTCHA."
 
-#: views/settings_translations.html:123
+#: views/settings_translations.html:129
 msgid "Your reCAPTCHA Secret Key"
 msgstr "Tu clave secreta reCAPTCHA"
 
-#: views/settings_translations.html:122
+#: views/settings_translations.html:128
 msgid "Your reCAPTCHA Site Key"
 msgstr "Tu clave de sitio reCAPTCHA"
 
-#: views/settings_translations.html:119
+#: views/settings_translations.html:125
 msgid "(disabled because GD or FreeType extension is missing)"
 msgstr "(deshabilitado porque falta la extensión GD o FreeType)"
 
-#: views/settings_translations.html:117
+#: views/settings_translations.html:123
 msgid "Sign up for an API key pair here."
 msgstr "Regístrate para un par de claves API aquí."
 
-#: views/settings_translations.html:113
+#: views/settings_translations.html:119
 msgid "Share anonymous data and help us improve the plugin. We appreciate your help!"
 msgstr "Compartir datos anónimos y ayudarnos a mejorar el plugin. ¡Valoramos tu ayuda!"
 
-#: views/settings_translations.html:112
+#: views/settings_translations.html:118
 msgid "Share anonymous data"
 msgstr "Compartir información anónima"
 
-#: views/settings_translations.html:108
+#: views/settings_translations.html:114
 msgid "Load 3rd-party libraries"
 msgstr "Cargar las librerías de terceros"
 
@@ -6999,153 +7347,153 @@ msgstr "Confirmación de registro"
 msgid "Basics"
 msgstr "Básico"
 
-#: views/subscribers/subscribers.html:116
+#: views/subscribers/subscribers.html:115
 msgid "Recalculate now"
 msgstr "Recalcular ahora"
 
-#: views/segments/translations.html:177 views/subscribers/subscribers.html:114
+#: views/segments/translations.html:178 views/subscribers/subscribers.html:113
 #: views/homepage.html:83
 msgid "Average percent of emails subscribers read in the last year"
 msgstr "Media porcentual de los correos leídos por los suscriptores el año pasado"
 
-#: views/segments/translations.html:176 views/homepage.html:82
+#: views/segments/translations.html:177 views/homepage.html:82
 msgid "20% or fewer"
 msgstr "20% o menos"
 
-#: views/segments/translations.html:174 views/subscribers/subscribers.html:111
+#: views/segments/translations.html:175 views/subscribers/subscribers.html:110
 #: views/homepage.html:80
 msgid "Low"
 msgstr "Bajo"
 
-#: views/segments/translations.html:173 views/homepage.html:79
+#: views/segments/translations.html:174 views/homepage.html:79
 msgid "between 20 and 50%"
 msgstr "entre el 20 y el 50%"
 
-#: views/segments/translations.html:170 views/homepage.html:76
+#: views/segments/translations.html:171 views/homepage.html:76
 msgid "50% or more"
 msgstr "50% o más"
 
-#: views/segments/translations.html:167 views/subscribers/subscribers.html:104
+#: views/segments/translations.html:168 views/subscribers/subscribers.html:103
 #: views/homepage.html:73
 msgid "Fewer than 3 emails sent"
 msgstr "Menos de 3 correos electrónicos enviados"
 
-#: views/segments/translations.html:166 views/subscribers/subscribers.html:103
+#: views/segments/translations.html:167 views/subscribers/subscribers.html:102
 #: views/homepage.html:72
 msgid "Not enough data."
 msgstr "No hay datos suficientes."
 
-#: views/segments/translations.html:162
+#: views/segments/translations.html:163
 msgid "This segment has %1$d subscribers."
 msgstr "Este segmento tiene %1$d suscriptores."
 
-#: views/segments/translations.html:161
+#: views/segments/translations.html:162
 msgid "It's taking longer than usual to generate the segment, which may be due to a complex configuration. Try using fewer or simpler conditions."
 msgstr "Está llevando más tiempo de los lo usual general el segmento, lo que puede deberse a una configuración compleja. Intenta utilizar menos o condiciones más simples."
 
-#: views/segments/translations.html:160
+#: views/segments/translations.html:161
 msgid "Calculating segment size…"
 msgstr "Calculando el tamaño del segmento..."
 
-#: views/segments/translations.html:152
+#: views/segments/translations.html:153
 msgid "Search categories"
 msgstr "Buscar categorías"
 
-#: views/segments/translations.html:151
+#: views/segments/translations.html:152
 msgid "amount"
 msgstr "cantidad"
 
-#: views/segments/translations.html:149
+#: views/segments/translations.html:150
 msgid "orders"
 msgstr "pedidos"
 
-#: views/segments/translations.html:119
+#: views/segments/translations.html:120
 msgid "Search subscriptions"
 msgstr "Buscar suscripciones"
 
-#: views/segments/translations.html:115
+#: views/segments/translations.html:116
 msgid "MailPoet custom field"
 msgstr "Campo personalizado de MailPoet"
 
-#: views/segments/translations.html:114
+#: views/segments/translations.html:115
 msgid "WordPress user role"
 msgstr "Perfil de usuario de WordPress"
 
-#: views/segments/translations.html:108
+#: views/segments/translations.html:109
 msgid "subscribed date"
 msgstr "fecha de suscripción"
 
-#: views/segments/translations.html:74
+#: views/segments/translations.html:75
 msgid "Select value"
 msgstr "Seleccionar valor"
 
-#: views/segments/translations.html:73
+#: views/segments/translations.html:74
 msgid "value"
 msgstr "valor"
 
-#: views/segments/translations.html:71
+#: views/segments/translations.html:72
 #: lib/Automation/Integrations/Core/Filters/StringFilter.php:31
 msgid "contains"
 msgstr "contiene"
 
-#: views/segments/translations.html:69
+#: views/segments/translations.html:70
 #: lib/Automation/Integrations/Core/Filters/NumberFilter.php:29
 msgid "equals"
 msgstr "igual"
 
-#: views/segments/translations.html:66 views/segments/translations.html:143
+#: views/segments/translations.html:67 views/segments/translations.html:144
 #: lib/Automation/Integrations/Core/Filters/NumberFilter.php:32
 msgid "less than"
 msgstr "menos de"
 
-#: views/segments/translations.html:65 views/segments/translations.html:141
+#: views/segments/translations.html:66 views/segments/translations.html:142
 msgid "more than"
 msgstr "más de"
 
-#: views/segments/translations.html:146
+#: views/segments/translations.html:147
 msgid "days"
 msgstr "días"
 
-#: views/segments/translations.html:62
+#: views/segments/translations.html:63
 msgid "opens"
 msgstr "aperturas"
 
-#: views/segments/translations.html:61
+#: views/segments/translations.html:62
 msgid "Select custom field"
 msgstr "Elige un campo personalizado"
 
-#: views/segments/translations.html:55
+#: views/segments/translations.html:56
 msgid "Loading data…"
 msgstr "Cargando datos..."
 
-#: views/segments/translations.html:51
+#: views/segments/translations.html:52
 msgid "Segment successfully added!"
 msgstr "¡Segmento añadido con éxito!"
 
-#: views/segments/translations.html:50
+#: views/segments/translations.html:51
 msgid "Segment successfully updated!"
 msgstr "¡Segmento actualizado con éxito!"
 
 #. translators: automation subject (entity entering automation) title
-#: views/segments/translations.html:48
+#: views/segments/translations.html:49
 #: lib/Automation/Integrations/MailPoet/Subjects/SegmentSubject.php:43
 msgid "Segment"
 msgstr "Segmento"
 
-#: views/segments/translations.html:47
+#: views/segments/translations.html:48
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:233
 msgid "Segments"
 msgstr "Segmentos"
 
-#: views/segments/translations.html:45
+#: views/segments/translations.html:46
 msgid "This is the total of all subscribers excluding all WordPress users."
 msgstr "Este es el total de suscriptores, excluyendo los usuarios de WordPress."
 
-#: views/segments/translations.html:44
+#: views/segments/translations.html:45
 msgid "This is the total of all subscribers including %1$d WordPress users. To exclude WordPress users, please purchase one of our premium plans."
 msgstr "Este es el total de todos los suscriptores, incluyendo %1$d usuarios de WordPress. Para excluir a los usuarios de WordPress, contrata uno de nuestros planes premium."
 
-#: views/segments/translations.html:35 views/segments/translations.html:49
+#: views/segments/translations.html:35 views/segments/translations.html:50
 msgid "This text box is for your own use and is never shown to your subscribers."
 msgstr "Este cuadro de texto es para su propio uso y no se muestra nunca a sus suscriptores."
 
@@ -7202,7 +7550,7 @@ msgstr "¡Lista actualizada correctamente!"
 msgid "Description"
 msgstr "Descripción"
 
-#: views/subscribers/subscribers.html:81
+#: views/subscribers/subscribers.html:80
 msgid "Tip:"
 msgstr "Consejo:"
 
@@ -7224,15 +7572,15 @@ msgstr "Novedades"
 msgid "immediately"
 msgstr "inmediatamente"
 
-#: views/segments/translations.html:186 views/subscribers/subscribers.html:91
+#: views/segments/translations.html:187 views/subscribers/subscribers.html:90
 msgid "Congratulations, you now have [subscribersCount] subscribers! Your plan is limited to [subscribersLimit] subscribers. You need to upgrade now to be able to continue using MailPoet."
 msgstr "¡Felicidades, ahora tienes [subscribersCount] suscriptores! Tu plan está limitado a [subscribersLimit] suscriptores. Necesitas mejorar tu plan para poder seguir usando MailPoet."
 
-#: views/subscribers/subscribers.html:90
+#: views/subscribers/subscribers.html:89
 msgid "Congratulations, you now have [subscribersCount] subscribers! Our free version is limited to [subscribersLimit] subscribers. You need to upgrade now to be able to continue using MailPoet."
 msgstr "¡Felicidades, ahora tienes [subscribersCount] suscriptores! Nuestra versión gratuita está limitada a [subscribersLimit]. Necesitas mejorar tu plan ahora para poder seguir usando MailPoet."
 
-#: views/subscribers/subscribers.html:89
+#: views/subscribers/subscribers.html:88
 msgid "Upgrade required"
 msgstr "Es necesario actualizar"
 
@@ -7250,11 +7598,11 @@ msgstr "Enviar un boletín de noticias con imágenes, botones, separadores y mar
 msgid "Learn more"
 msgstr "Aprende más"
 
-#: views/settings_translations.html:169
+#: views/settings_translations.html:175
 msgid "See video guide"
 msgstr "Ver la videoguía"
 
-#: views/segments/translations.html:175 views/subscribers/subscribers.html:112
+#: views/segments/translations.html:176 views/subscribers/subscribers.html:111
 msgid "Something to improve."
 msgstr "Algo que mejorar."
 
@@ -7262,16 +7610,16 @@ msgstr "Algo que mejorar."
 msgid "Average"
 msgstr "Promedio"
 
-#: views/segments/translations.html:172 views/subscribers/subscribers.html:109
+#: views/segments/translations.html:173 views/subscribers/subscribers.html:108
 msgid "Good stuff."
 msgstr "Buen material."
 
-#: views/segments/translations.html:171 views/subscribers/subscribers.html:108
+#: views/segments/translations.html:172 views/subscribers/subscribers.html:107
 #: views/homepage.html:77 lib/Twig/Functions.php:367 lib/Twig/Functions.php:377
 msgid "Good"
 msgstr "Bien"
 
-#: views/segments/translations.html:168 views/subscribers/subscribers.html:105
+#: views/segments/translations.html:169 views/subscribers/subscribers.html:104
 #: views/homepage.html:74 lib/Twig/Functions.php:365 lib/Twig/Functions.php:375
 msgid "Excellent"
 msgstr "Excelente"
@@ -7280,7 +7628,13 @@ msgstr "Excelente"
 msgid "Created on"
 msgstr "Creado el"
 
+#: views/subscribers/subscribers.html:73
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:234
+msgid "Statistics"
+msgstr "Estadísticas"
+
 #: lib/Automation/Integrations/MailPoet/Actions/SendEmailAction.php:158
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:146
 #: lib/WooCommerce/Emails/MarketingConfirmation.php:138
 msgid "Subject"
 msgstr "Asunto"
@@ -8332,7 +8686,7 @@ msgstr "Enlace"
 msgid "Welcome Email"
 msgstr "Correo electrónico de bienvenia"
 
-#: lib/Config/Menu.php:502
+#: lib/Config/Menu.php:517
 msgid "Logs"
 msgstr "Registros"
 
@@ -8415,11 +8769,11 @@ msgstr "Este valor debe ser un correo electrónico válido."
 msgid "This value seems to be invalid."
 msgstr "Este valor no parece ser válido."
 
-#: views/form/front_end_form.html:74 views/homepage.html:62
+#: views/form/front_end_form.html:76 views/homepage.html:62
 msgid "Close"
 msgstr "Cerrar"
 
-#: views/subscribers/subscribers.html:93 views/layout.html:132
+#: views/subscribers/subscribers.html:92 views/layout.html:132
 msgid "Upgrade Now"
 msgstr "Mejorar ahora"
 
@@ -8673,253 +9027,253 @@ msgstr "Sí"
 msgid "Preselect today's date:"
 msgstr "Preselecciona la fecha de hoy:"
 
-#: views/form/front_end_form.html:65
+#: views/form/front_end_form.html:67
 msgid "An error occurred, make sure you have filled all the required fields."
 msgstr "Se produjo un error, asegúrese de haber rellenado todos los campos obligatorios."
 
-#: views/form/editor.html:205
+#: views/form/editor.html:211
 msgid "A video tour of the form editor"
 msgstr "Un tour en video del editor de formularios"
 
-#: views/form/editor.html:204
+#: views/form/editor.html:210
 msgid "Close Button Style"
 msgstr "Estilo de botón de cerrar"
 
-#: views/form/editor.html:203
+#: views/form/editor.html:209
 msgid "Psssst. We try our best to show you what the widget might look like, but better check the final result on your website."
 msgstr "Psssst. ¡Hemos hecho todo lo posible por mostrarte cómo se vería el widget, pero mejor revisa el resultado final en tu web!"
 
-#: views/form/editor.html:185
+#: views/form/editor.html:191
 msgid "Theme’s default fonts"
 msgstr "Fuentes por defecto del tema"
 
-#: views/form/editor.html:184
+#: views/form/editor.html:190
 msgid "Font Family"
 msgstr "Familia de fuentes"
 
-#: views/form/editor.html:183
+#: views/form/editor.html:189
 msgid "Form Preview"
 msgstr "Vista previa del formulario"
 
-#: views/form/editor.html:182
+#: views/form/editor.html:188
 msgid "This is what the error message looks like."
 msgstr "Este es el aspecto del mensaje de error."
 
-#: views/form/editor.html:181
+#: views/form/editor.html:187
 msgid "This is what the success message looks like."
 msgstr "Este es el aspecto del mensaje de éxito."
 
-#: views/form/editor.html:180
+#: views/form/editor.html:186
 msgid "The custom field [name] already exists. Please choose another name."
 msgstr "El campo personalizado [name] ya existe. Por favor, elige otro nombre."
 
-#: views/form/editor.html:176
+#: views/form/editor.html:182
 msgid "New Custom Field."
 msgstr "Nuevo campo personalizado."
 
-#: views/form/editor.html:175
+#: views/form/editor.html:181
 msgid "Create a new custom field for your subscribers."
 msgstr "Crear un nuevo campo personalizado para tus suscriptores."
 
-#: views/form/editor.html:174
+#: views/form/editor.html:180
 msgid "Create Custom Field"
 msgstr "Crear campo personalizado"
 
-#: views/form/templatesLegacy/settings/field.hbs:61 views/form/editor.html:173
+#: views/form/templatesLegacy/settings/field.hbs:61 views/form/editor.html:179
 msgid "Automatically add paragraphs"
 msgstr "Añadir párrafos automáticamente"
 
-#: views/form/editor.html:171
+#: views/form/editor.html:177
 msgid "Subscribe to our newsletter and join [mailpoet_subscribers_count] other subscribers."
 msgstr "Suscríbete a nuestro boletín y únete a otros [mailpoet_subscribers_count] suscriptores."
 
-#: views/form/editor.html:170
+#: views/form/editor.html:176
 msgid "Display custom text or HTML code in your form."
 msgstr "Mostrar texto personalizado o código HTML en tu formulario."
 
-#: views/form/editor.html:169
+#: views/form/editor.html:175
 msgid "Custom HTML"
 msgstr "HTML personalizado"
 
-#: views/form/editor.html:166
+#: views/form/editor.html:172
 msgid "Display label within input"
 msgstr "Mostrar la etiqueta dentro del botón de envío"
 
-#: views/form/editor.html:164
+#: views/form/editor.html:170
 msgid "Email input or submit is missing. Try reloading the form editor."
 msgstr "Falta el campo de correo electrónico o el botón de enviar. Prueba a recargar el editor de formularios."
 
-#: views/form/editor.html:162
+#: views/form/editor.html:168
 msgid "Button used to submit the form."
 msgstr "Botón utilizado para enviar el formulario."
 
-#: views/form/editor.html:161
+#: views/form/editor.html:167
 msgid "Submit button"
 msgstr "Botón de envío"
 
-#: views/form/editor.html:160
+#: views/form/editor.html:166
 msgid "Input field used to catch subscribers’ email addresses."
 msgstr "Campo de entrada utilizado para captar el correo electrónico de los suscriptores."
 
-#: views/form/editor.html:158
+#: views/form/editor.html:164
 msgid "Select the list that you want to add"
 msgstr "Selecciona la lista que quieres añadir"
 
-#: views/form/editor.html:157 views/subscribers/importExport/import.html:51
+#: views/form/editor.html:163 views/subscribers/importExport/import.html:51
 msgid "Please select at least one list"
 msgstr "Por favor, selecciona al menos una lista"
 
-#: views/form/editor.html:156
+#: views/form/editor.html:162
 msgid "Select list(s):"
 msgstr "Seleccionar la(s) lista(s):"
 
-#: views/form/editor.html:155
+#: views/form/editor.html:161
 msgid "Allow your subscribers to select which list(s) they want to subscribe to."
 msgstr "Permitir a tus suscriptores elegir a qué lista(s) quieren suscribirse."
 
-#: views/form/editor.html:154
+#: views/form/editor.html:160
 msgid "List selection"
 msgstr "Selección de listas"
 
-#: views/form/editor.html:153
+#: views/form/editor.html:159
 msgid "Input field used to catch subscribers’ last names."
 msgstr "Campo de entrada utilizado para captar el apellido de los suscriptores."
 
-#: views/form/editor.html:151
+#: views/form/editor.html:157
 msgid "Input field used to catch subscribers’ first names."
 msgstr "Campo de entrada utilizado para captar el nombre de los suscriptores."
 
-#: views/form/editor.html:149
+#: views/form/editor.html:155
 msgid "Mandatory field"
 msgstr "Campo obligatorio"
 
-#: views/form/templatesLegacy/settings/values.hbs:4 views/form/editor.html:148
+#: views/form/templatesLegacy/settings/values.hbs:4 views/form/editor.html:154
 msgid "Add item"
 msgstr "Añadir elemento"
 
 #: views/form/templatesLegacy/settings/validate.hbs:21
-#: views/form/editor.html:147
+#: views/form/editor.html:153
 msgid "Phone number, (+,-,#,(,) and spaces allowed)"
 msgstr "Número de teléfono, se permiten (+,-#,(,) y espacios."
 
 #: views/form/templatesLegacy/settings/validate.hbs:16
-#: views/form/editor.html:146
+#: views/form/editor.html:152
 msgid "Alphanumerical"
 msgstr "Alfanumérico"
 
 #: views/form/templatesLegacy/settings/validate.hbs:11
-#: views/form/editor.html:145
+#: views/form/editor.html:151
 msgid "Numbers only"
 msgstr "Sólo números"
 
 #: views/form/templatesLegacy/settings/validate.hbs:6
-#: views/form/editor.html:144
+#: views/form/editor.html:150
 msgid "Nothing"
 msgstr "Nada"
 
-#: views/form/editor.html:143
+#: views/form/editor.html:149
 msgid "Validate for"
 msgstr "Validar por"
 
-#: views/form/editor.html:134
+#: views/form/editor.html:140
 msgid "Preselect today’s date"
 msgstr "Preseleccionar la fecha de hoy"
 
 #: views/form/templatesLegacy/settings/date_formats.hbs:9
-#: views/form/editor.html:133
+#: views/form/editor.html:139
 msgid "Order"
 msgstr "Orden"
 
 #: views/form/templatesLegacy/settings/date_types.hbs:2
-#: views/form/editor.html:132
+#: views/form/editor.html:138
 msgid "Type of date"
 msgstr "Tipo de fecha"
 
-#: views/form/editor.html:127
+#: views/form/editor.html:133
 msgid "Display on posts with these tags"
 msgstr "Mostrar en las entradas que tengan esas etiquetas"
 
-#: views/form/editor.html:125
+#: views/form/editor.html:131
 msgid "Display on posts with these categories"
 msgstr "Mostrar en las entradas que tengan estas categorías"
 
 #: views/form/templatesLegacy/settings/field_form.hbs:33
-#: views/form/editor.html:122
+#: views/form/editor.html:128
 msgid "Checkbox"
 msgstr "Casilla de verificación"
 
 #: views/form/templatesLegacy/settings/field_form.hbs:29
-#: views/form/editor.html:121
+#: views/form/editor.html:127
 msgid "Radio buttons"
 msgstr "Botones de Radio"
 
 #: views/form/templatesLegacy/settings/field_form.hbs:25
-#: views/form/editor.html:120
+#: views/form/editor.html:126
 msgid "Text Area"
 msgstr "Área de texto"
 
 #: views/form/templatesLegacy/settings/field_form.hbs:21
-#: views/form/editor.html:119
+#: views/form/editor.html:125
 msgid "Text Input"
 msgstr "Introduzca texto"
 
-#: views/form/editor.html:118
+#: views/form/editor.html:124
 msgid "This field will be deleted for all your subscribers. Are you sure?"
 msgstr "Este campo se eliminará de todos sus suscriptores. ¿Estás seguro?"
 
-#: views/form/editor.html:115
+#: views/form/editor.html:121
 msgid "Number of lines"
 msgstr "Número de líneas"
 
-#: views/form/editor.html:114
+#: views/form/editor.html:120
 msgid "Layout"
 msgstr "Diseño"
 
-#: views/form/editor.html:113
+#: views/form/editor.html:119
 msgid "Custom Fields"
 msgstr "Campos personalizados"
 
-#: views/form/editor.html:112
+#: views/form/editor.html:118
 msgid "Fields"
 msgstr "Campos"
 
-#: views/form/editor.html:110
+#: views/form/editor.html:116
 msgid "Go to Page"
 msgstr "Ir a la página"
 
-#: views/form/editor.html:109
+#: views/form/editor.html:115
 msgid "Show message"
 msgstr "Mostrar mensaje"
 
-#: views/form/editor.html:108
+#: views/form/editor.html:114
 msgid "After submit…"
 msgstr "Después del envío..."
 
-#: views/form/editor.html:107
+#: views/form/editor.html:113
 msgid "This form adds the subscribers to these lists"
 msgstr "Esta formulario añade suscriptores a estas listas"
 
-#: views/form/editor.html:103
+#: views/form/editor.html:109
 msgid "You can add this form to a [link]widget area of your theme[/link] (new tab)."
 msgstr "Puedes añadir este formulario a un [link]área de widgets de tu tema[/link](pestaña nueva)."
 
-#: views/form/editor.html:101
+#: views/form/editor.html:107
 msgid "Show animation on display"
 msgstr "Animar cuando se muestre"
 
-#: views/form/editor.html:84
+#: views/form/editor.html:90
 msgid "This form placement allows you to add this form at the end of all the pages or posts, below the content."
 msgstr "Esta posición de formulario te permite añadir este formulario al final de todas las páginas o entradas, debajo del contenido."
 
-#: views/form/editor.html:83
+#: views/form/editor.html:89
 msgid "Exit-intent display"
 msgstr "Pantalla a mostrar cuando haya intención de salida"
 
-#: views/form/editor.html:82
+#: views/form/editor.html:88
 msgid "Show the form immediately if the visitor attempts to leave the site."
 msgstr "Mostrar el formulario inmediatamente si el visitante intenta salir del sitio."
 
-#: views/form/editor.html:81
+#: views/form/editor.html:87
 msgid "Display on exit-intent"
 msgstr "Mostrar cuando haya intención de salida"
 
@@ -8983,7 +9337,7 @@ msgid "Form"
 msgstr "Formulario"
 
 #: views/form/editor.html:45 views/segments/translations.html:38
-#: views/subscribers/subscribers.html:87
+#: views/subscribers/subscribers.html:86
 msgid "Back"
 msgstr "Atrás"
 
@@ -9061,7 +9415,7 @@ msgid "MailPoet is now sending your emails"
 msgstr "MailPoet ya está enviando tus correos electrónicos"
 
 #: views/emails/congratulatoryMssEmail.html:52
-#: views/segments/translations.html:169 views/subscribers/subscribers.html:106
+#: views/segments/translations.html:170 views/subscribers/subscribers.html:105
 msgid "Congrats!"
 msgstr "¡Felicidades!"
 
@@ -9130,20 +9484,20 @@ msgid "Congrats! You’re progressing well so far. Complete your upgrade thanks 
 msgstr "¡Enhorabuena! Vas muy bien hasta ahora. Completa la mejora con esta [link]lista de comprobación[/link]."
 
 #. translators: %1$d is the amount of hours.
-#: views/settings_translations.html:201 lib/Twig/Functions.php:265
+#: views/settings_translations.html:207 lib/Twig/Functions.php:265
 msgid "every %1$d hours"
 msgstr "cada %1$d horas"
 
-#: views/settings_translations.html:200 lib/Twig/Functions.php:263
+#: views/settings_translations.html:206 lib/Twig/Functions.php:263
 msgid "every hour"
 msgstr "cada hora"
 
 #. translators: %1$d is the amount of minutes.
-#: views/settings_translations.html:199 lib/Twig/Functions.php:262
+#: views/settings_translations.html:205 lib/Twig/Functions.php:262
 msgid "every %1$d minutes"
 msgstr "cada %1$d minutos"
 
-#: views/settings_translations.html:198 lib/Twig/Functions.php:260
+#: views/settings_translations.html:204 lib/Twig/Functions.php:260
 msgid "every minute"
 msgstr "cada minuto"
 
@@ -9223,7 +9577,7 @@ msgstr "¿Necesitas cambiar tu dirección de correo electrónico? Date de baja a
 #: views/newsletter/templates/components/save.hbs:22
 #: views/newsletter/templates/components/save.hbs:27
 #: views/newsletter/templates/components/save.hbs:48
-#: views/subscribers/subscribers.html:86
+#: views/subscribers/subscribers.html:85
 #: lib/Subscription/ManageSubscriptionFormRenderer.php:81
 msgid "Save"
 msgstr "Guardar"
@@ -9290,6 +9644,7 @@ msgstr "Por favor, deja el primer campo vacío."
 #: views/emails/statsNotificationGarden.html:226
 #: views/segments/translations.html:11 views/subscribers/subscribers.html:32
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:128
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:135
 #: lib/Subscribers/SubscriberListingRepository.php:376
 #: lib/Subscription/ManageSubscriptionFormRenderer.php:196
 msgid "Bounced"
@@ -9311,6 +9666,7 @@ msgstr "Inactivo"
 #: views/subscribers/subscribers.html:30
 #: views/subscription/admin_user_status_field.html:23
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:120
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:136
 #: lib/Subscribers/SubscriberListingRepository.php:366
 #: lib/Subscription/ManageSubscriptionFormRenderer.php:188
 msgid "Unsubscribed"
@@ -9337,7 +9693,7 @@ msgstr "Suscrito"
 msgid "New subscriber to %s"
 msgstr "Nuevo suscriptor a %s"
 
-#: views/segments/translations.html:165 views/subscribers/subscribers.html:102
+#: views/segments/translations.html:166 views/subscribers/subscribers.html:101
 #: views/homepage.html:71
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:152
 #: lib/Subscribers/ImportExport/PersonalDataExporters/NewsletterClicksExporter.php:28
@@ -9386,6 +9742,7 @@ msgstr "IP suscrita"
 #: views/help.html:47
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:104
 #: lib/Automation/Integrations/WooCommerce/Fields/OrderFieldsFactory.php:196
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:128
 #: lib/Subscribers/ImportExport/PersonalDataExporters/SubscriberExporter.php:75
 #: lib/Subscription/ManageSubscriptionFormRenderer.php:176
 msgid "Status"
@@ -9453,12 +9810,14 @@ msgstr "Abierto a las"
 
 #: views/emails/statsNotificationAutomatedEmailsGarden.html:161
 #: views/emails/statsNotificationGarden.html:122
-#: views/subscribers/subscribers.html:76
+#: views/subscribers/subscribers.html:75
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:129
 #: lib/Subscribers/ImportExport/PersonalDataExporters/NewslettersExporter.php:82
 #: lib/Subscribers/ImportExport/PersonalDataExporters/NewslettersExporter.php:91
 msgid "Opened"
 msgstr "Abiertos"
 
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:148
 #: lib/Subscribers/ImportExport/PersonalDataExporters/NewslettersExporter.php:75
 msgid "Sent at"
 msgstr "Enviado a las"
@@ -9655,7 +10014,7 @@ msgid "Current day of the month number"
 msgstr "Número del dia del mes en curso"
 
 #: views/form/templatesLegacy/settings/field_form.hbs:41
-#: views/form/editor.html:131 lib/Newsletter/Shortcodes/ShortcodesHelper.php:62
+#: views/form/editor.html:137 lib/Newsletter/Shortcodes/ShortcodesHelper.php:62
 msgid "Date"
 msgstr "Fecha"
 
@@ -9696,7 +10055,7 @@ msgid "First Name"
 msgstr "Nombre"
 
 #. translators: automation subject (entity entering automation) title
-#: views/segments/translations.html:53 views/subscribers/subscribers.html:45
+#: views/segments/translations.html:54 views/subscribers/subscribers.html:45
 #: views/help.html:71
 #: lib/Automation/Integrations/MailPoet/Subjects/SubscriberSubject.php:49
 #: lib/EmailEditor/Integrations/MailPoet/PersonalizationTagManager.php:92
@@ -9733,6 +10092,7 @@ msgstr "Enviando"
 msgid "Scheduled"
 msgstr "Programado"
 
+#. translators: %s: a list of comma separated error messages
 #: views/newsletter/templates/blocks/posts/settingsSelection.hbs:12
 #: views/newsletter/templates/blocks/products/settingsSelection.hbs:9
 #: lib/Newsletter/Listing/NewsletterListingRepository.php:117
@@ -10000,7 +10360,7 @@ msgid "Year, month, day"
 msgstr "Año, mes, día"
 
 #: views/form/templatesLegacy/blocks/date_years.hbs:5
-#: views/form/editor.html:137 views/subscribers/subscribers.html:83
+#: views/form/editor.html:143 views/subscribers/subscribers.html:82
 #: lib/Form/Block/Date.php:89 lib/Form/Block/Date.php:105
 #: lib/Form/Block/Date.php:182
 #: lib/Newsletter/Shortcodes/ShortcodesHelper.php:84
@@ -10012,7 +10372,7 @@ msgid "Please select a year"
 msgstr "Por favor, selecciona un año"
 
 #: views/form/templatesLegacy/blocks/date_months.hbs:3
-#: views/form/editor.html:136 views/subscribers/subscribers.html:84
+#: views/form/editor.html:142 views/subscribers/subscribers.html:83
 #: lib/Form/Block/Date.php:80 lib/Form/Block/Date.php:147
 msgid "Month"
 msgstr "Mes"
@@ -10021,8 +10381,8 @@ msgstr "Mes"
 msgid "Please select a month"
 msgstr "Por favor, selecciona un mes"
 
-#: views/form/templatesLegacy/blocks/date_days.hbs:3 views/form/editor.html:135
-#: views/subscribers/subscribers.html:85 lib/Form/Block/Date.php:71
+#: views/form/templatesLegacy/blocks/date_days.hbs:3 views/form/editor.html:141
+#: views/subscribers/subscribers.html:84 lib/Form/Block/Date.php:71
 #: lib/Form/Block/Date.php:213
 msgid "Day"
 msgstr "Diario"
@@ -10859,6 +11219,7 @@ msgstr "Se ha añadido una nota a tu pedido"
 #: lib/Config/PopulatorData/Templates/Avocado.php:999
 #: lib/Config/PopulatorData/Templates/Birds.php:209
 #: lib/Config/PopulatorData/Templates/Birds.php:1730
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:58
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:836
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:1163
 #: lib/Config/PopulatorData/Templates/BrandingAgencyNews.php:105
@@ -10987,6 +11348,7 @@ msgstr "Tienda infantil"
 #: lib/Config/PopulatorData/Templates/Avocado.php:863
 #: lib/Config/PopulatorData/Templates/Birds.php:1349
 #: lib/Config/PopulatorData/Templates/Birds.php:1583
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:280
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:812
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:1046
 #: lib/Config/PopulatorData/Templates/BrandingAgencyNews.php:1688
@@ -11124,6 +11486,7 @@ msgstr "Faith"
 #: lib/Config/PopulatorData/Templates/Avocado.php:863
 #: lib/Config/PopulatorData/Templates/Birds.php:1349
 #: lib/Config/PopulatorData/Templates/Birds.php:1583
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:280
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:812
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:1046
 #: lib/Config/PopulatorData/Templates/BrandingAgencyNews.php:1688
@@ -11311,6 +11674,7 @@ msgstr "Aguacate"
 #: lib/Config/PopulatorData/Templates/Avocado.php:863
 #: lib/Config/PopulatorData/Templates/Birds.php:1349
 #: lib/Config/PopulatorData/Templates/Birds.php:1583
+#: lib/Config/PopulatorData/Templates/BirthdayCelebration.php:280
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:812
 #: lib/Config/PopulatorData/Templates/BookStoreWithCoupon.php:1046
 #: lib/Config/PopulatorData/Templates/BrandingAgencyNews.php:1688
@@ -11443,11 +11807,11 @@ msgstr "Darse de Baja"
 msgid "App Welcome"
 msgstr "Apps bienvenidas"
 
-#: lib/Config/Populator.php:368
+#: lib/Config/Populator.php:369
 msgid "This list is automatically created when you install MailPoet."
 msgstr "Esta lista se crea automáticamente al instalar MailPoet."
 
-#: lib/Config/Populator.php:366
+#: lib/Config/Populator.php:367
 msgid "Newsletter mailing list"
 msgstr "Lista de correos del boletín"
 
@@ -11476,11 +11840,11 @@ msgstr "Listas de MailPoet"
 msgid "MailPoet Subscribers"
 msgstr "Suscriptores de MailPoet"
 
-#: lib/Config/Menu.php:479 lib/Config/Menu.php:480
+#: lib/Config/Menu.php:494 lib/Config/Menu.php:495
 msgid "WooCommerce Setup"
 msgstr "Configuración de WooCommerce"
 
-#: lib/Config/Menu.php:198 lib/Config/Menu.php:199
+#: lib/Config/Menu.php:200 lib/Config/Menu.php:201
 msgid "Welcome Wizard"
 msgstr "Asistente de bienvenida"
 
@@ -11488,44 +11852,44 @@ msgstr "Asistente de bienvenida"
 msgid "Settings"
 msgstr "Ajustes"
 
-#: views/subscribers/subscribers.html:47 lib/Config/Menu.php:390
+#: views/subscribers/subscribers.html:47 lib/Config/Menu.php:405
 msgid "Lists"
 msgstr "Listas"
 
-#: views/subscribers/importExport/export.html:90 lib/Config/Menu.php:377
+#: views/subscribers/importExport/export.html:90 lib/Config/Menu.php:379
 msgid "Export"
 msgstr "Exportar"
 
-#: views/subscribers/importExport/import.html:100 lib/Config/Menu.php:364
+#: views/subscribers/importExport/import.html:100 lib/Config/Menu.php:366
 msgid "Import"
 msgstr "Importar"
 
-#: views/homepage.html:64 lib/Config/Menu.php:339 lib/Config/Menu.php:340
+#: views/homepage.html:64 lib/Config/Menu.php:341 lib/Config/Menu.php:342
 msgid "Subscribers"
 msgstr "Suscriptores"
 
-#: lib/Config/Menu.php:326 lib/Config/Menu.php:327
+#: lib/Config/Menu.php:328 lib/Config/Menu.php:329
 msgid "Select Form Template"
 msgstr "Elige plantilla de formulario"
 
-#: lib/Config/Menu.php:306 lib/Config/Menu.php:307
+#: lib/Config/Menu.php:308 lib/Config/Menu.php:309
 msgid "Form Editor"
 msgstr "Editor de formulario"
 
-#: views/newsletter/editor.html:368 lib/Config/Menu.php:267
+#: views/newsletter/editor.html:368 lib/Config/Menu.php:269
 msgid "Newsletter Editor"
 msgstr "Editor de boletín"
 
 #. translators: Name of a content pattern used as starting content of an email
-#: lib/Config/Menu.php:266
+#: lib/Config/Menu.php:268
 #: lib/EmailEditor/Integrations/MailPoet/Patterns/Library/NewsletterPattern.php:69
 #: lib/EmailEditor/Integrations/MailPoet/Templates/Library/Newsletter.php:21
 #: lib/EmailEditor/Integrations/MailPoet/Templates/Library/Newsletter.php:25
 msgid "Newsletter"
 msgstr "Boletín"
 
-#: lib/Config/Menu.php:241 lib/Config/Menu.php:242
-#: lib/EmailEditor/Integrations/MailPoet/EmailEditor.php:81
+#: lib/Config/Menu.php:243 lib/Config/Menu.php:244
+#: lib/EmailEditor/Integrations/MailPoet/EmailEditor.php:84
 msgid "Emails"
 msgstr "Correos electrónicos"
 
@@ -11536,7 +11900,7 @@ msgstr "Boletín de MailPoet"
 #. Plugin Name of the plugin
 #. Author of the plugin
 #: views/woo_system_info.html:5 mailpoet.php lib/Config/Capabilities.php:114
-#: lib/Config/Menu.php:211 lib/Config/Menu.php:212 lib/Config/Menu.php:729
+#: lib/Config/Menu.php:213 lib/Config/Menu.php:214 lib/Config/Menu.php:748
 #: lib/Config/PrivacyPolicy.php:12
 #: lib/WooCommerce/MultichannelMarketing/MPMarketingChannel.php:49
 #: lib/WooCommerce/WooSystemInfoController.php:41
@@ -11593,7 +11957,7 @@ msgstr "Envía automáticamente un correo electrónico según del comportamiento
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: views/segments/translations.html:153
+#: views/segments/translations.html:154
 #: lib/AutomaticEmails/WooCommerce/Events/PurchasedProduct.php:105
 msgid "Search products"
 msgstr "Buscar productos"
@@ -11680,50 +12044,53 @@ msgstr "Ya existe esta lista."
 msgid "List name is required."
 msgstr "El nombre de la lista es obligatorio."
 
-#: lib/API/MP/v1/Subscribers.php:120
+#: lib/API/MP/v1/Subscribers.php:134
 msgid "This subscriber already exists."
 msgstr "Este suscriptor ya existe."
 
-#: lib/API/MP/v1/Subscribers.php:112
+#: lib/API/MP/v1/Subscribers.php:126
 msgid "Subscriber email address is required."
 msgstr "Se requiere la dirección de correo electrónico del suscriptor."
 
 #. translators: %s is the count of lists
-#: lib/API/MP/v1/Subscribers.php:486
+#: lib/API/MP/v1/Subscribers.php:583
 msgid "List with ID '%s' does not exist."
 msgid_plural "Lists with IDs '%s' do not exist."
 msgstr[0] "La lista con ID %s no existe."
 msgstr[1] "Las listas con los IDs %s no existen."
 
-#: lib/API/MP/v1/Subscribers.php:400
+#: lib/API/MP/v1/Subscribers.php:497
 msgid "At least one segment ID is required."
 msgstr "Se necesita, al menos, un ID de segmento."
 
-#: views/form/editor.html:152 views/segments/translations.html:86
+#: views/form/editor.html:158 views/segments/translations.html:87
 #: views/subscribers/subscribers.html:26 lib/API/MP/v1/CustomFields.php:43
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:80
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:127
 #: lib/Subscribers/ImportExport/ImportExportFactory.php:62
 #: lib/Subscription/ManageSubscriptionFormRenderer.php:166
 msgid "Last name"
 msgstr "Apellido"
 
-#: views/form/editor.html:150 views/segments/translations.html:85
+#: views/form/editor.html:156 views/segments/translations.html:86
 #: views/subscribers/subscribers.html:25 lib/API/MP/v1/CustomFields.php:35
 #: lib/Automation/Integrations/MailPoet/Fields/SubscriberFieldsFactory.php:72
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:126
 #: lib/Subscribers/ImportExport/ImportExportFactory.php:61
 #: lib/Subscription/ManageSubscriptionFormRenderer.php:157
 msgid "First name"
 msgstr "Nombre"
 
-#: views/form/editor.html:159 views/newsletter/editor.html:1306
-#: views/newsletter/editor.html:1307 views/segments/translations.html:54
-#: views/segments/translations.html:87
+#: views/form/editor.html:165 views/newsletter/editor.html:1306
+#: views/newsletter/editor.html:1307 views/segments/translations.html:55
+#: views/segments/translations.html:88
 #: views/subscription/manage_subscription.html:9 views/help.html:70
 #: lib/API/MP/v1/CustomFields.php:27
 #: lib/Automation/Integrations/WordPress/Subjects/UserSubject.php:73
-#: lib/EmailEditor/Integrations/MailPoet/EmailEditor.php:82
+#: lib/EmailEditor/Integrations/MailPoet/EmailEditor.php:85
 #: lib/EmailEditor/Integrations/MailPoet/PersonalizationTagManager.php:108
 #: lib/Form/Templates/Templates/InitialForm.php:22
+#: lib/Newsletter/Statistics/Export/StatisticsExporter.php:125
 #: lib/Subscribers/ImportExport/ImportExportFactory.php:60
 #: lib/Subscribers/ImportExport/PersonalDataExporters/SubscriberExporter.php:71
 msgid "Email"
@@ -11747,8 +12114,8 @@ msgstr "Por favor, escribe tu dirección de correo electrónico"
 
 #: lib/API/JSON/v1/Subscribers.php:96 lib/API/JSON/v1/Subscribers.php:190
 #: lib/API/JSON/v1/Subscribers.php:206 lib/API/JSON/v1/Subscribers.php:218
-#: lib/API/JSON/v1/Subscribers.php:248 lib/API/JSON/v1/SubscriberStats.php:45
-#: lib/API/MP/v1/Subscribers.php:427
+#: lib/API/JSON/v1/Subscribers.php:248 lib/API/JSON/v1/SubscriberStats.php:53
+#: lib/API/MP/v1/Subscribers.php:524
 msgid "This subscriber does not exist."
 msgstr "Este suscriptor no existe."
 
@@ -11874,7 +12241,7 @@ msgstr "No se ha podido enviar esta lista a la papelera."
 
 #: lib/API/JSON/v1/Segments.php:105 lib/API/JSON/v1/Segments.php:169
 #: lib/API/JSON/v1/Segments.php:179 lib/API/JSON/v1/Segments.php:243
-#: lib/API/JSON/v1/Segments.php:265 lib/API/MP/v1/Subscribers.php:441
+#: lib/API/JSON/v1/Segments.php:265 lib/API/MP/v1/Subscribers.php:538
 msgid "This list does not exist."
 msgid_plural "These lists do not exist."
 msgstr[0] "Esta lista no existe."
@@ -11892,28 +12259,31 @@ msgstr "Error al instalar el plugin MailPoet Premium."
 msgid "Premium key is not valid."
 msgstr "La clave de Premim no es válida."
 
-#: lib/API/JSON/v1/Newsletters.php:351
+#: lib/API/JSON/v1/Newsletters.php:371
 msgid "Please specify receiver information."
 msgstr "Por favor, especifica la información del receptor."
 
-#: lib/API/JSON/v1/Newsletters.php:327
+#: lib/API/JSON/v1/Newsletters.php:347
 msgid "Newsletter data is missing."
 msgstr "Se perdieron los datos del boletín."
 
-#: lib/API/JSON/v1/Newsletters.php:232
+#: lib/API/JSON/v1/Newsletters.php:252
 msgid "This email has incorrect state."
 msgstr "Este correo electrónico tiene un estado incorrecto."
 
-#: lib/API/JSON/v1/Newsletters.php:189 lib/API/JSON/v1/SendingQueue.php:95
-#: lib/API/JSON/v1/SendingQueue.php:227 lib/Services/Bridge/API.php:376
+#: lib/API/JSON/v1/Newsletters.php:209 lib/API/JSON/v1/SendingQueue.php:95
+#: lib/API/JSON/v1/SendingQueue.php:227
+#: lib/Newsletter/NewsletterResendController.php:151
+#: lib/Services/Bridge/API.php:376
 msgid "Subscribers limit reached."
 msgstr "Se ha alcanzado el límite de suscriptores."
 
-#: lib/API/JSON/v1/Newsletters.php:134 lib/API/JSON/v1/Newsletters.php:151
-#: lib/API/JSON/v1/Newsletters.php:196 lib/API/JSON/v1/Newsletters.php:272
-#: lib/API/JSON/v1/Newsletters.php:288 lib/API/JSON/v1/Newsletters.php:302
-#: lib/API/JSON/v1/Newsletters.php:319 lib/API/JSON/v1/Newsletters.php:334
-#: lib/API/JSON/v1/Newsletters.php:358
+#: lib/API/JSON/v1/Newsletters.php:154 lib/API/JSON/v1/Newsletters.php:171
+#: lib/API/JSON/v1/Newsletters.php:216 lib/API/JSON/v1/Newsletters.php:292
+#: lib/API/JSON/v1/Newsletters.php:308 lib/API/JSON/v1/Newsletters.php:322
+#: lib/API/JSON/v1/Newsletters.php:339 lib/API/JSON/v1/Newsletters.php:354
+#: lib/API/JSON/v1/Newsletters.php:378 lib/API/JSON/v1/Newsletters.php:498
+#: lib/API/JSON/v1/StatisticsExport.php:203
 #: lib/EmailEditor/Integrations/MailPoet/EmailEditorPreviewEmail.php:62
 msgid "This email does not exist."
 msgstr "Este correo no existe."
@@ -11942,13 +12312,13 @@ msgstr "Sólo un administrador puede editar formularios que contengan bloques de
 msgid "New form"
 msgstr "Nuevo formulario"
 
-#. translators: %1$s is a comma-seperated list of allowed values, %2$s the
+#. translators: %1$s is a comma-separated list of allowed values, %2$s the
 #. status the user specified.
 #: lib/API/JSON/v1/Forms.php:126
 msgid "Invalid status. Allowed values are (%1$s), you specified %2$s"
 msgstr "Estado no válido. Los valores permitidos son (%1$s), especificaste %2$s"
 
-#: lib/API/JSON/v1/Forms.php:108 lib/API/JSON/v1/Newsletters.php:183
+#: lib/API/JSON/v1/Forms.php:108 lib/API/JSON/v1/Newsletters.php:203
 msgid "You need to specify a status."
 msgstr "Necesitas un estado específico."
 
