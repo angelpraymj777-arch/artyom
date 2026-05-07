@@ -607,3 +607,135 @@ function mi_ultimos_posts_shortcode($atts) {
     return $html;
 }
 add_shortcode('ultimos_posts', 'mi_ultimos_posts_shortcode');
+
+// ============================================
+// DÍA 12 - AJAX Handlers
+// ============================================
+
+/**
+ * AJAX: Cargar productos para práctica del día 12
+ */
+function artyom_ajax_cargar_productos() {
+    // Verificar nonce por seguridad
+    if (!wp_verify_nonce($_POST['nonce'], 'artyom_ajax_nonce')) {
+        wp_send_json_error('Nonce inválido');
+        return;
+    }
+    
+    // Verificar que es una petición AJAX
+    if (!defined('DOING_AJAX') || !DOING_AJAX) {
+        wp_send_json_error('No es AJAX');
+        return;
+    }
+    
+    // Obtener productos (usando WooCommerce si está disponible)
+    $productos = [];
+    
+    if (function_exists('wc_get_products')) {
+        $products = wc_get_products([
+            'limit' => 5,
+            'orderby' => 'date',
+            'order' => 'DESC'
+        ]);
+        
+        foreach ($products as $product) {
+            $productos[] = [
+                'id' => $product->get_id(),
+                'nombre' => $product->get_name(),
+                'precio' => $product->get_price(),
+                'stock' => $product->get_stock_quantity() ?: 0
+            ];
+        }
+    } else {
+        // fallback: usar get_posts
+        $posts = get_posts([
+            'post_type' => 'product',
+            'numberposts' => 5,
+            'post_status' => 'publish'
+        ]);
+        
+        foreach ($posts as $post) {
+            $productos[] = [
+                'id' => $post->ID,
+                'nombre' => $post->post_title,
+                'precio' => get_post_meta($post->ID, '_price', true) ?: '0',
+                'stock' => get_post_meta($post->ID, '_stock', true) ?: '0'
+            ];
+        }
+    }
+    
+    wp_send_json_success($productos);
+}
+add_action('wp_ajax_artyom_cargar_productos', 'artyom_ajax_cargar_productos');
+
+/**
+ * AJAX: Buscar productos
+ */
+function artyom_ajax_buscar_productos() {
+    if (!wp_verify_nonce($_POST['nonce'], 'artyom_ajax_nonce')) {
+        wp_send_json_error('Nonce inválido');
+        return;
+    }
+    
+    $busqueda = sanitize_text_field($_POST['busqueda']);
+    
+    $productos = [];
+    $posts = get_posts([
+        'post_type' => 'product',
+        'numberposts' => 10,
+        'post_status' => 'publish',
+        's' => $busqueda
+    ]);
+    
+    foreach ($posts as $post) {
+        $productos[] = [
+            'id' => $post->ID,
+            'nombre' => $post->post_title,
+            'precio' => get_post_meta($post->ID, '_price', true) ?: '0'
+        ];
+    }
+    
+    wp_send_json_success($productos);
+}
+add_action('wp_ajax_artyom_buscar_productos', 'artyom_ajax_buscar_productos');
+
+/**
+ * AJAX: Enviar mensaje de contacto
+ */
+function artyom_ajax_enviar_contacto() {
+    if (!wp_verify_nonce($_POST['nonce'], 'artyom_ajax_nonce')) {
+        wp_send_json_error('Nonce inválido');
+        return;
+    }
+    
+    $nombre = sanitize_text_field($_POST['nombre']);
+    $email = sanitize_email($_POST['email']);
+    $mensaje = sanitize_textarea_field($_POST['mensaje']);
+    
+    // Validar datos
+    if (empty($nombre) || empty($email) || empty($mensaje)) {
+        wp_send_json_error('Todos los campos son requeridos');
+        return;
+    }
+    
+    if (!is_email($email)) {
+        wp_send_json_error('Email inválido');
+        return;
+    }
+    
+    // Aquí podrías guardar en BD o enviar email
+    // Por ahora solo retornamos éxito
+    wp_send_json_success('Mensaje enviado correctamente');
+}
+add_action('wp_ajax_artyom_enviar_contacto', 'artyom_ajax_enviar_contacto');
+
+/**
+ * Enqueue scripts y localize para AJAX
+ */
+function artyom_enqueue_ajax_scripts() {
+    wp_localize_script('jquery', 'artyom_ajax', [
+        'ajaxurl' => admin_url('admin-ajax.php'),
+        'nonce' => wp_create_nonce('artyom_ajax_nonce')
+    ]);
+}
+add_action('wp_enqueue_scripts', 'artyom_enqueue_ajax_scripts');
