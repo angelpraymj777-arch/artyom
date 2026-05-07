@@ -1,0 +1,347 @@
+# 📋 RESUMEN COMPLETO DÍA 11 - PHP y WordPress
+
+## Proyecto: Tienda de Ropa "Artyom" (artyom.local)
+
+---
+
+## 🔧 ANTES DE EMPEZAR
+
+### Configuración inicial:
+1. Abrir sitio WordPress del Mes 1 y confirmar que funciona
+2. Abrir VS Code con el proyecto cargado
+3. Verificar que **PHP Intelephense** esté instalado en VS Code
+4. Crear rama nueva en Git: `git checkout -b dia-11-php-wp`
+
+### Git y GitHub:
+```bash
+cd artyom
+git init
+git config user.email "angelpraymj777-arch@users.noreply.github.com"
+git config user.name "angelpraymj777-arch"
+git remote add origin https://github.com/angelpraymj777-arch/artyom.git
+git branch -M main
+```
+
+---
+
+## 📚 BLOQUE 1 — Sintaxis PHP 8 (60 min)
+
+### Archivos crear:
+- `practica-dia11.php` en la carpeta pública del proyecto
+
+### Contenido del archivo:
+```php
+<?php
+/**
+ * Día 11 - Práctica de sintaxis PHP 8
+ * TIENDA DE ROPA Y ACCESORIOS
+ */
+
+// 1. Variables y tipos
+$nombre_producto = "Camisa Formal Blanca";
+$precio = 59.99;
+$stock = 150;
+$en_oferta = true;
+$colores_disponibles = ["Blanco", "Negro", "Azul"];
+$categoria = null;
+
+// 2. Arrays asociativos
+$producto = [
+    'nombre' => 'Camisa Formal Blanca',
+    'sku' => 'CAM-001-BLC',
+    'precio' => 59.99,
+    'categoria' => 'Camisas',
+    'tallas' => ['S', 'M', 'L', 'XL'],
+    'colores' => ['Blanco', 'Negro', 'Azul'],
+    'en_stock' => true,
+    'valoracion' => 4.5
+];
+
+// 3. Operador Null Coalescing
+$datos_producto = [
+    'nombre' => 'Vestido Elegante Negro',
+    'precio' => 129.99,
+    'descripcion' => 'Vestido de noche...'
+];
+$nombre = $datos_producto['nombre'] ?? 'Producto sin nombre';
+$material = $datos_producto['material'] ?? 'No especificado';
+
+// 4. Arrow Functions
+$calcular_descuento = fn($precio, $porcentaje) => $precio - ($precio * $porcentaje / 100);
+$calcular_impuesto = fn($precio) => $precio * 1.21;
+$formatear_precio = fn($precio) => '$' . number_format($precio, 2);
+$es_bajo_stock = fn($stock) => $stock < 10;
+```
+
+### Ejecutar:
+```bash
+# Abrir en navegador
+start http://artyom.local/practica-dia11.php
+```
+
+---
+
+## 🧱 BLOQUE 2 — OOP Básico (60 min)
+
+### Archivo crear: `oop-producto.php`
+
+### Contenido:
+```php
+<?php
+class Producto {
+    public string $nombre;
+    public float $precio;
+    public string $categoria;
+    public int $stock;
+    public array $tallas;
+    public array $colores;
+    
+    public function __construct(
+        string $nombre = '', 
+        float $precio = 0.0, 
+        string $categoria = '', 
+        int $stock = 0,
+        array $tallas = [],
+        array $colores = []
+    ) {
+        $this->nombre = $nombre;
+        $this->precio = $precio;
+        $this->categoria = $categoria;
+        $this->stock = $stock;
+        $this->tallas = $tallas;
+        $this->colores = $colores;
+    }
+    
+    public function mostrar(): string {
+        return "🎽 {$this->nombre} | \${$this->precio} | Stock: {$this->stock}";
+    }
+    
+    public function getPrecioFormateado(): string {
+        return '$' . number_format($this->precio, 2);
+    }
+    
+    public function hayStock(): bool {
+        return $this->stock > 0;
+    }
+    
+    public function esBajoStock(int $umbral = 10): bool {
+        return $this->stock < $umbral;
+    }
+    
+    public function getPrecioConDescuento(float $porcentaje): float {
+        return $this->precio - ($this->precio * $porcentaje / 100);
+    }
+}
+
+// Instanciar
+$camisa = new Producto("Camisa Formal Blanca", 59.99, "Camisas", 50, ["S","M","L","XL"], ["Blanco","Negro","Azul"]);
+$vestido = new Producto("Vestido Elegante Negro", 129.99, "Vestidos", 15, ["XS","S","M","L"], ["Negro","Rojo","Azul marino"]);
+$bolso = new Producto("Bolso de Mano premium", 89.50, "Accesorios", 5, ["Única"], ["Negro","Marrón","Beige"]);
+```
+
+### WP_Query — Identificar en `/wp-includes/class-wp-query.php`:
+- `__construct()` línea ~4088
+- `get_posts()` línea ~1894
+- `query()` línea ~3954
+- `have_posts()` línea ~3832
+- `the_post()` línea ~3757
+
+### WP_User — Propiedades en `/wp-includes/class-wp-user.php`:
+- `$data` - objeto stdClass con datos del usuario
+- `$ID` - ID del usuario
+- `$caps` - capacidades individuales
+- `$roles` - roles del usuario
+- `$allcaps` - todas las capacidades
+
+### Ejecutar:
+```bash
+start http://artyom.local/oop-producto.php
+```
+
+---
+
+## 🌐 BLOQUE 3 — APIs Clave de WordPress (60 min)
+
+### Archivo crear: `wp-api-practica.php`
+
+### Contenido:
+```php
+<?php
+require_once __DIR__ . '/wp-load.php';
+
+// 1. get_posts()
+$posts = get_posts(['numberposts' => 3]);
+var_dump($posts);
+
+// 2. get_post_meta()
+$productos = get_posts(['post_type' => 'product', 'numberposts' => 1, 'post_status' => 'publish']);
+$precio = get_post_meta($productos[0]->ID, '_price', true);
+$sku = get_post_meta($productos[0]->ID, '_sku', true);
+
+// 3. wp_remote_get()
+$response = wp_remote_get('https://api.github.com');
+$body = wp_remote_retrieve_body($response);
+$data = json_decode($body, true);
+
+// 4. WP_Query vs get_posts()
+$wp_query_obj = new WP_Query(['posts_per_page' => 2, 'post_status' => 'publish']);
+```
+
+### Ejecutar:
+```bash
+start http://artyom.local/wp-api-practica.php
+```
+
+---
+
+## 🏷️ BLOQUE 4 — Shortcode [ultimos_posts] (60 min)
+
+### Editar archivo: `wp-content/themes/astra-child/functions.php`
+
+### Agregar al final del archivo:
+
+```php
+// ============================================
+// DÍA 11 - Shortcode [ultimos_posts]
+// ============================================
+
+/**
+ * Obtiene los últimos posts
+ * @param int $numposts Número de posts a obtener
+ * @return array Array de posts
+ */
+function obtener_ultimos_posts($numposts = 5) {
+    return get_posts([
+        'numberposts' => intval($numposts),
+        'orderby' => 'date',
+        'order' => 'DESC',
+        'post_status' => 'publish'
+    ]);
+}
+
+/**
+ * Obtiene el precio especial de un post
+ * @param object $post Objeto post de WordPress
+ * @return string Precio especial o vacío si no existe
+ */
+function obtener_precio_especial_post($post) {
+    return get_post_meta($post->ID, '_precio_especial', true) ?: '';
+}
+
+/**
+ * Shortcode [ultimos_posts]
+ * Muestra los últimos 5 posts en una lista <ul>
+ */
+function mi_ultimos_posts_shortcode($atts) {
+    $atts = shortcode_atts([
+        'numposts' => 5
+    ], $atts, 'ultimos_posts');
+
+    $posts = obtener_ultimos_posts(intval($atts['numposts']));
+    
+    if (empty($posts)) {
+        return '<p>No hay posts disponibles.</p>';
+    }
+
+    $html = '<ul class="ultimos-posts-list">';
+    foreach ($posts as $p) {
+        $precio_especial = obtener_precio_especial_post($p);
+        $li_class = $precio_especial ? 'has-special-price' : '';
+        $html .= '<li class="' . esc_attr($li_class) . '">';
+        $html .= '<a href="' . esc_url(get_permalink($p->ID)) . '">';
+        $html .= esc_html($p->post_title);
+        $html .= '</a>';
+        if ($precio_especial) {
+            $html .= ' <span class="special-price">' . esc_html($precio_especial) . '</span>';
+        }
+        $html .= '</li>';
+    }
+    $html .= '</ul>';
+
+    // CSS inline para el shortcode
+    static $added_styles = false;
+    if (!$added_styles) {
+        $html .= '<style>
+        .ultimos-posts-list { list-style:none; padding:0; margin:20px 0; }
+        .ultimos-posts-list li { padding:10px 0; border-bottom:1px solid #eee; }
+        .ultimos-posts-list li:last-child { border-bottom:none; }
+        .ultimos-posts-list a { color:#333; text-decoration:none; }
+        .ultimos-posts-list a:hover { color:#667eea; }
+        .ultimos-posts-list .special-price { color:#c0392b; font-weight:bold; margin-left:10px; }
+        </style>';
+        $added_styles = true;
+    }
+
+    return $html;
+}
+add_shortcode('ultimos_posts', 'mi_ultimos_posts_shortcode');
+```
+
+### Para probar:
+1. Crear página con contenido `[ultimos_posts]`
+2. O ejecutar script `crear-pagina-prueba.php`:
+```php
+<?php
+require_once __DIR__ . '/wp-load.php';
+$pagina_id = wp_insert_post([
+    'post_title' => 'Posts Recientes - Prueba',
+    'post_name' => 'posts-recientes-prueba',
+    'post_content' => '[ultimos_posts]',
+    'post_type' => 'page',
+    'post_status' => 'publish',
+    'post_author' => 1,
+]);
+echo '<a href="' . get_permalink($pagina_id) . '">Ver página</a>';
+```
+
+---
+
+## 📤 CIERRE - Checklist de Entregable
+
+### Git:
+```bash
+cd artyom
+git checkout -b dia-11-php-wp
+git add .
+git commit -m "Día 11: shortcode ultimos_posts"
+git push origin dia-11-php-wp
+```
+
+### Lo que queda manual:
+1. Tomar screenshot de la página con shortcode
+2. Guardar screenshot en `entregables/dia-11.png`
+3. Enviar link del commit a Marcos
+4. Marcar página como completada en Notion
+
+### Enlace al commit creado:
+https://github.com/angelpraymj777-arch/artyom/commit/0d06ca5
+
+---
+
+## ❌ ERRORES TÍPICOS A EVITAR
+
+- NO usar `echo` directo dentro del shortcode (usar `return`)
+- NO modificar archivos del core ni del theme padre
+- SIEMPRE usar `esc_html()` / `esc_attr()` / `esc_url()` en salidas
+- Cargar WordPress con `wp-load.php` para usar funciones WP
+
+---
+
+## 📁 Archivos creados/modificados
+
+1. `app/public/practica-dia11.php` - PHP 8 sintaxis
+2. `app/public/oop-producto.php` - OOP básico
+3. `app/public/wp-api-practica.php` - APIs WordPress
+4. `app/public/wp-content/themes/astra-child/functions.php` - Shortcode [ultimos_posts]
+5. `app/public/crear-pagina-prueba.php` - Script para probar shortcode
+6. `app/public/limpiar-paginas.php` - Cleanup
+
+---
+
+## 🔑 Conceptos aprendidos
+
+1. **PHP 8**: Variables, tipos, arrays asociativos, null coalescing (??), arrow functions (fn() =>)
+2. **OOP**: Clases, propiedades, constructor, métodos, instanciación
+3. **WordPress APIs**: get_posts(), get_post_meta(), wp_remote_get(), WP_Query
+4. **Shortcodes**: Crear shortcode con add_shortcode(), uso de esc_html()
+5. **Git/GitHub**: init, add, commit, push, branching
